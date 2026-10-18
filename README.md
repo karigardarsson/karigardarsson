@@ -1,25 +1,19 @@
 # Hey, I'm Kári
 
-Maker and hobbyist developer from Iceland
+I'm from Iceland, and I have a tendency to get a little carried away when something catches my interest
 
-I build electronic instruments, experiment with embedded systems, and enjoy figuring out how hardware and software work under the hood
+I've done a pretty random mix of things over the years, from cooking and metalworking to photography and web development.
+Not exactly a straight career path, but I've always enjoyed learning new things and working with my hands
 
-### What I'm working on
+I'm into music, science, psychology, game design, electronics and probably way too many other things
 
-**Syntakt Firmware Research**  
-Custom firmware, ColdFire reverse engineering, community mod integration and exploring new synthesis engines
+These days I spend a lot of time messing around with synthesizers, microcontrollers, programming, 3D printing and whatever weird idea gets stuck in my head
 
-**Digitakt II Tools**  
-MIDI SysEx, device communication, read/write/verify workflows and firmware research
+I have a habit of starting with a simple question and somehow ending up three days deep in something I barely knew existed a week earlier. 
+Lately that's been firmware reverse engineering, which got a little out of hand
 
-**MIDI Swiss Army Knife**  
-A custom MIDI hardware project for Elektron instruments, combining sequencing, harmony tools, routing and composition workflows
+I like building things, taking things apart, figuring out why they don't work and occasionally getting them to work again
 
-**Lunar Apparatus**  
-An experimental synthesizer built around Daisy Seed, exploring granular synthesis, resynthesis, DSP and custom interfaces
+Some of my projects turn into genuinely useful things. Others are just experiments that seemed like a good idea at the time
 
-### Interests
-
-Embedded systems · Audio DSP · Synthesizers · Electronics · Reverse engineering · Making things
-
-Mostly experiments, prototypes and things tested on real hardware
+And I'm perfectly fine with both
