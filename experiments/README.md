@@ -1,10 +1,18 @@
 # Kári’s Lab · Experiments
 
-I’ve been messing around with a Digitakt II and a Syntakt in Iceland. Mostly on my own, although at one point I did have eight coding agents working for me and I’d somehow managed to give two others the same identity.
+I’m Kári. I make little instruments and sequencing tools for the Digitakt II and Syntakt here in Iceland.
 
-I was going to finish a few of these things before showing anyone. Then I went back through the old conversations and realised I’d quite like to show you this bit too.
+I like taking a sound apart. Say I’ve got a recording of someone hitting a bit of metal. I might only want the way it rings. Can I keep that bit and play it with the click of a rimshot from another sample? That became [Resonant Grafting](resonant-grafting.md).
 
-**[Operation Capitol 55](capitol-55.md)** is probably a good place to start.
+I’m just as interested in what happens when you put your hands on the machine. [GRLAB](grlab.md) probably gives you the best idea of how I go about designing a screen.
+
+## Short notes from the lab
+
+I went back through the builds and my listening notes and put together 29 short entries. Some of these are still rough. I’d love to hear from anyone who’s tried something similar.
+
+- [Digitakt II · Sounds](digitakt-sounds.md) · DUM, Tine, Móða, a four-channel Amiga player and six more.
+- [Digitakt II · Patterns and songs](patterns-and-songs.md) · Two ways to get a bass line, a keyboard made of slices and a use for empty space in Song Mode.
+- [Syntakt and the workbench](workbench.md) · Patch cables on a small screen, two voices that play each other, FM-1 and a few smaller experiments.
 
 ## Things I wanted to play
 
@@ -31,7 +39,9 @@ I was going to finish a few of these things before showing anyone. Then I went b
 
 ---
 
-I kick ideas around with ChatGPT and use Codex extensively for research, programming and testing. I do the listening and the fiddling with the actual boxes. The short bits of conversation here are translated from Icelandic, sometimes shortened. The Digitakt II screens are emulator captures from my experiments built on [digikit by Em D](https://github.com/ElekLabs/digikit).
+I work out how I want these instruments to sound and play, design the controls and try them on my own gear. I bounce ideas around with ChatGPT and use Codex extensively for research, programming and testing. Sometimes I specify exactly what a knob should do. Sometimes I leave the brief wide open to see what comes back.
+
+The conversation excerpts are translated from Icelandic, sometimes shortened. The Digitakt II screens are emulator captures from my experiments built on [digikit by Em D](https://github.com/ElekLabs/digikit).
 
 These are my notes, including the stuff that went wrong. There’s no firmware here to install. For the Digitakt II tools I’ve released, see [digitakt-ii-research](https://github.com/karigardarsson/digitakt-ii-research).
 
