@@ -42,7 +42,7 @@ Fuck.
 
 I went straight back to number eight and asked it to think much bigger. It had followed my instructions beautifully.
 
-That turned into **Sample DNA / Song Body**. We tried the same pattern with sound characteristics taken from glass, a kalimba, a ride bell, an acoustic guitar and a human voice. That worked offline. Getting the two boxes to do the whole thing together was still open.
+That turned into **[Sample DNA / Song Body](sample-dna.md)**. We tried the same pattern with sound characteristics taken from glass, a kalimba, a ride bell, an acoustic guitar and a human voice. That worked offline. Getting the two boxes to do the whole thing together was still open.
 
 ## Whatever happened to the workers?
 

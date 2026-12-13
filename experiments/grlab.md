@@ -19,9 +19,9 @@ When the first redesign came back I had a screen full of perfectly useful inform
 
 I was looking at **SIZE** and **DENSITY**. We were talking about grains. Why couldn’t I just have a little spray of pixels that got bigger and denser?
 
-![GRLAB CLOUD with a guitar sample loaded. A spray of grains fans out from the circular display.](media/grlab-cloud.png)
+<a href="media/grlab-flux-spread.png"><img src="media/grlab-flux-spread.png" width="384" alt="FLUX with a guitar sample. SPREAD is set to 25% and the description reads Companion separation."></a> &nbsp; <a href="media/grlab-cloud.png"><img src="media/grlab-cloud.png" width="384" alt="CLOUD on the same guitar sample. FIELD is set to FOLD and the grains fan out from the centre."></a>
 
-*The CLOUD page in the emulator, with a guitar sample loaded and FIELD set to FOLD.*
+*Same guitar, both engines. FLUX in black with SPREAD selected, CLOUD in white with FIELD set to FOLD.*
 
 The next problem was that I wanted to see position just as much as size and density. And speed. And I still needed to know which of the eight knobs I was about to turn.
 
@@ -41,7 +41,7 @@ That’s what “Continuous pitch field / No scales” means on the screen.
 
 I once tried to explain how I design things to a chat that was curious about how my head works. I ended up walking it through GRLAB, screen by screen.
 
-Take **B** and **C** in that picture. B picks the effect. C changes its value or switches it on and off. I can go back and forth between those two without my hands getting in the way of the display. D still opens the normal sample pool. The little description on the right stays in the same place, which was occasionally a pain in the arse to make fit.
+Look at **B** and **C** on those two screens. B picks the effect. C changes its value or switches it on and off. I can go back and forth between those two without my hands getting in the way of the display. D still opens the normal sample pool. The little description on the right stays in the same place, which was occasionally a pain in the arse to make fit.
 
 What bothered me when I played was having to go digging through the effects to switch engines. I wanted to try putting that on a press of H. I also kept meaning to put the things I used most at the beginning of the list.
 
@@ -65,6 +65,6 @@ I could try different samples, find the upper limit that worked by ear and then,
 
 I need the knob so I can find the number.
 
-*This capture shows a later version than the one I first played. Modified firmware derived from [digikit by Em D](https://github.com/ElekLabs/digikit).*
+*These emulator captures show a later version than the one I first played. Modified firmware derived from [digikit by Em D](https://github.com/ElekLabs/digikit).*
 
 [Back to the lab](README.md) · [Resonant Grafting](resonant-grafting.md)
