@@ -1,6 +1,6 @@
 # Kári’s Lab · Experiments
 
-I’m Kári. I make little instruments and sequencing tools for the Digitakt II and Syntakt here in Iceland.
+I’m Kári, based in Iceland. I design and build synthesizers, sampling tools and sequencer extensions for the Digitakt II and Syntakt.
 
 I like taking a sound apart. Say I’ve got a recording of someone hitting a bit of metal. I might only want the way it rings. Can I keep that bit and play it with the click of a rimshot from another sample? That became [Resonant Grafting](resonant-grafting.md).
 
