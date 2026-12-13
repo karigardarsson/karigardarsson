@@ -2,16 +2,14 @@
 
 *15 November 2026 · Two Codex chats*
 
-I’d just spent a night trying to keep six coding agents away from each other. Now I wanted two of them to feed on each other’s work.
+I’d just spent a night trying to keep [six coding agents](blind-trial.md) away from each other. Now I wanted two of them to feed on each other’s work.
 
 **A was the Mutator. B was the Parasite.** A would build something, B would get its hands on it, and whatever B came up with went straight back to A. Each generation had to leave enough behind for the other one to pick it up and reproduce it.
 
 > **Me**\
 > And obviously we take a checkpoint every time something works.
 
-Obviously.
-
-## A slight administrative problem
+## Two versions of generation three
 
 At one point I sent instructions for A to B.
 
@@ -24,15 +22,13 @@ We kept both.
 
 ## What was actually evolving?
 
-By the fourth generation one of the experiments, **PHASEARCHIVE**, was carrying two incompatible memories of its past. We could give it exactly the same recorded input twice, right down to the random seed, then choose which memory survived at 2.6 seconds.
+By the fourth round **PHASEARCHIVE** could store two histories of the sound it had processed. We played it the same recording twice with the same random seed. At 2.6 seconds we selected a different history on each run.
 
 In the offline comparison the first 124,878 samples matched. At 48 kHz that puts the first difference at 2.601625 seconds.
 
-I like that result. For once there’s a very precise answer to the question of when the two versions started disagreeing.
-
 ## What I kept
 
-Two other experiments caught my attention. B had produced **TWINSHUTTLE** and A had produced **COUNTERCLAIM**. The idea was to take the delayed interaction from one and the changing internal connections from the other and see if I could play them.
+B made **TWINSHUTTLE** and A made **COUNTERCLAIM**. I wanted to see if I could play something that combined the delay from one with the changing connections from the other.
 
 That became [Counterbody](counterbody.md).
 

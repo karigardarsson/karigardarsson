@@ -1,46 +1,42 @@
 # Kári’s Lab · Experiments
 
-I’m Kári, based in Iceland. I design and build synthesizers, sampling tools and sequencer extensions for the Digitakt II and Syntakt.
+I went looking for six drum synths I’d made for the Syntakt and found [eighteen](drum-mutants.md).
 
-This is a collection of experiments, ongoing projects and things I haven’t quite gotten around to finishing yet.
+## Project notes
 
-## Short notes from the lab
-
-I went back through the builds and my listening notes and put together 29 short entries. Some of these are still rough. I’d love to hear from anyone who’s tried something similar.
-
-- [Digitakt II · Sounds](digitakt-sounds.md) · DUM, Tine, Móða, a four-channel Amiga player and six more.
-- [Digitakt II · Patterns and songs](patterns-and-songs.md) · Two ways to get a bass line, a keyboard made of slices and a use for empty space in Song Mode.
-- [Syntakt and the workbench](workbench.md) · Patch cables on a small screen, two voices that play each other, FM-1 and a few smaller experiments.
+- [Digitakt II · Sounds](digitakt-sounds.md) · DUM, Tine, Móða, a four-channel Amiga MOD player and six more.
+- [Digitakt II · Patterns and songs](patterns-and-songs.md) · Pattern LAB, Garden, Song Morph, keyboard zones for slices and a few other things.
+- [Syntakt and the workbench](workbench.md) · SY PATCH, a modular synth on the Digitakt, a few Syntakt experiments, FM-1 and some tools.
 
 ## Things I wanted to play
 
 - [GRLAB](grlab.md) · I wanted to see the grains. The first attempt looked like a spreadsheet.
-- [Resonant Grafting](resonant-grafting.md) · Can I hit one sample with another?
+- [Resonant Grafting](resonant-grafting.md) · Playing the resonances of one sample with the attack of another.
 - [CHIMERA 8](chimera-8.md) · Eight notes on one trig. Two of them are C.
 - [Does everything have to be a wave?](sy-fold.md) · The day I asked for the stock Elektron meter back.
-- [Drum Mutants](drum-mutants.md) · Six new drums, twelve other machines and a slightly awkward soundcheck.
-- [Three more for later](later.md) · A synthetic throat, an oscillator on the edge and a sequencer that plays in the gaps.
+- [Drum Mutants](drum-mutants.md) · Six drum synths, twelve more engines and the day I finally tried them together.
+- [Three more for later](later.md) · A synthetic throat, an unstable oscillator and a sequencer that fills in the gaps.
 
 ## Things I wanted to find out
 
-- [The blind trial](blind-trial.md) · Give three agents exactly the same brief. Now do it again on the other box.
+- [The blind trial](blind-trial.md) · I gave three Codex agents the same prompt to see if they’d build the same synth.
 - [Project Darwin](darwin.md) · What if I made them inherit each other’s work?
-- [Counterbody](counterbody.md) · The instrument I actually wanted to keep.
-- [Engine 49](engine-49.md) · Breeding the synth instead of the preset. A detour into the FM-1.
-- [Sample DNA](sample-dna.md) · Can the Syntakt borrow a glass from the Digitakt?
-- [Operation Capitol 55](capitol-55.md) · What happened to the eight I sent into the mines.
+- [Counterbody](counterbody.md) · A browser synth where every note changes the body the next one plays through.
+- [Engine 49](engine-49.md) · What if I could breed two synth engines the same way I was breeding presets?
+- [Sample DNA](sample-dna.md) · Using the resonances of a recorded sound to shape a Syntakt synth.
+- [Operation Capitol 55](capitol-55.md) · I had 55% of my weekly Codex allowance left. I sent eight Codex agents into the mines.
 
-## Meanwhile, in another chat
+## Two more stories
 
-- [Mr. Modular and the H button](mr-modular.md) · A small promise I made about the year 2047.
-- [Bang goes to France](bang.md) · I lost a percussion sample somewhere between Red Wine 8 and Space Cadet 3.
+- [Modular+ and the H button](mr-modular.md) · Several Syntakt mods shared the same shortcut. I made a promise at 05:34.
+- [Bang goes to France](bang.md) · Testing my +Drive browser with a percussion hit called Bang 122.
 
 ---
 
-I work out how I want these instruments to sound and play, design the controls and try them on my own gear. I bounce ideas around with ChatGPT and use Codex extensively for research, programming and testing. Sometimes I specify exactly what a knob should do. Sometimes I leave the brief wide open to see what comes back.
+I use ChatGPT for ideas and Codex for much of the research, coding and testing.
 
 The conversation excerpts are translated from Icelandic, sometimes shortened. The Digitakt II screens are emulator captures from my experiments built on [digikit by Em D](https://github.com/ElekLabs/digikit).
 
-These are my notes, including the stuff that went wrong. There’s no firmware here to install. For the Digitakt II tools I’ve released, see [digitakt-ii-research](https://github.com/karigardarsson/digitakt-ii-research).
+For downloads, see my [Digitakt II releases](https://github.com/karigardarsson/digitakt-ii-research) and [Syntakt MAX](../syntakt.md), or go [back to my profile](../README.md).
 
 *Kári Garðarsson · December 2026*

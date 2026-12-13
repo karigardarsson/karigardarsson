@@ -13,7 +13,7 @@ At some point I told ChatGPT I felt like a Hunger Games director who had it far 
 > **Me**\
 > Seriously, we need to use up some tokens. There’s still 55% left. Send Codex off in all directions to do something.
 
-ChatGPT came up with eight jobs and called the whole thing Operation Capitol 55.
+ChatGPT came up with eight jobs, one for each “district”, and called the whole thing Operation Capitol 55.
 
 > **Me**\
 > SEND EIGHT CODEX AGENTS INTO THE MINES!!
@@ -25,30 +25,33 @@ So I did.
 > **Me**\
 > 54% left
 
-Fuck.
-
 ## What came out of the mines
 
 | District | Job | What happened |
 | --- | --- | --- |
 | 01 | Boot Heist | A 26-feature Syntakt build went from 365 bytes short to 42,071 bytes spare at boot. The trick was to compress it *less*. |
-| 02 | FX3 Prison Break | WARM, HALO and ECHO could finally live in the same build. You pick one at a time. |
+| 02 | FX3 Prison Break | I could include WARM, HALO and ECHO in the same Syntakt build and select one effect at a time. |
 | 03 | Ancestor | Playing a note changes the instrument the next note gets to play. |
 | 04 | Origami | You can reconnect two resonating strips while a note is still ringing. |
 | 05 | Song Mutations | The hi-hat got stuck in a loop and my Syntakt froze. STOP didn’t work. |
 | 06 | Symbiosis | Two MATTER voices feed audio into each other’s resonators. |
-| 07 | SHARC Truth Machine | This one ended up making the rules. |
-| 08 | Elektron Crossbreed | I asked for the smallest useful interaction between the two machines. I got a perfectly sensible MIDI arrangement. |
+| 07 | SHARC Truth Machine | Find out why a synth that passed in the emulator froze my Digitakt II. |
+| 08 | Elektron Crossbreed | One MIDI cable let the Digitakt II control the filter on the Syntakt. |
 
-I went straight back to number eight and asked it to think much bigger. It had followed my instructions beautifully.
+I’d asked number eight for the smallest useful thing the two boxes could do together. It had followed my instructions beautifully.
 
-That turned into **[Sample DNA / Song Body](sample-dna.md)**. We tried the same pattern with sound characteristics taken from glass, a kalimba, a ride bell, an acoustic guitar and a human voice. That worked offline. Getting the two boxes to do the whole thing together was still open.
+I went straight back to number eight and asked it to think much bigger.
+
+> **Me**\
+> Think much bigger. DSP level if possible.
+
+That became **[Sample DNA / Song Body](sample-dna.md)**. We ran the same pattern five times using a glass, a kalimba, a ride bell, an acoustic guitar and a human voice. That worked on the computer. I still had to get the two boxes talking to each other.
 
 ## Whatever happened to the workers?
 
 I went back through the original conversations about a month later.
 
-The agent I’d hired to pull off a bank heist was now helping me recover and archive months of lost engineering work.
+The agent I’d hired to pull off a bank heist was now helping me recover and archive months of engineering work.
 
 The one that froze my Syntakt went on to help me research how the Syntakt loads and saves projects.
 
@@ -62,23 +65,19 @@ I hadn’t.
 
 ## The one that got out of hand
 
-Remember District 07?
+District 07 was looking into REANIMATOR, a synth from the blind trial that turns a recording into a playable instrument.
 
-An earlier Digitakt II synth called REANIMATOR had exposed a lovely little problem. Restoring two processor registers in the wrong order could leave the next voice trying to write its audio to address zero. The emulator had missed a side effect of one of those writes.
+We found that restoring two processor registers in the wrong order could make the next voice write audio to address zero. The emulator had missed a side effect of one of those writes.
 
 I wanted a test that would catch that next time. Then I asked for a rule. If the tests didn’t cover something important, the agent had to say so before calling a build ready.
 
-That became **CAPITOL55**, a mandatory check in my local Digitakt II audio development workflow.
+That became **CAPITOL55**. I now have to run it before I can sign off on a new audio build for my Digitakt II.
 
 Does ordinary sample playback still work? Can I browse and preview a sample while the new synth is playing? What happens when I change machines? If I save a project, turn the Digitakt off and come back tomorrow, do I get the same sound back?
 
-Some of those questions require me to get off the computer and actually try it.
+For some of this I have to get the actual Digitakt out.
 
-Missing evidence? **BLOCKED.**
-
-Outdated evidence? **BLOCKED.**
-
-Successfully tested a slightly different firmware build? Lovely. **BLOCKED.**
+The check returns **BLOCKED** if the evidence is missing, out of date or belongs to a different firmware build.
 
 This is an actual line from my development rules.
 
@@ -100,7 +99,7 @@ For my Digitakt II OS 1.17 setup, the check matches a test report to the source 
 5. Saving and recalling Projects and Sounds after a real power cycle.
 6. Audio, timing and browser behavior on the physical instrument.
 
-For example, my Reed Organ experiment passed its file integrity checks. I could replay the panel input and trace audio through to the converter in emulation. CAPITOL55 still returned **BLOCKED**. I was missing, among other things, evidence from the physical box.
+Reed Organ passed the file checks. In the emulator I could replay the panel input and follow the audio all the way to the converter. CAPITOL55 still said **BLOCKED**. One of the things missing was a test on the Digitakt itself.
 
 I could carry on experimenting. I couldn’t count it as an approved integration.
 
@@ -115,8 +114,6 @@ A few weeks later I came across CAPITOL55 in another technical report and couldn
 
 > **ChatGPT**\
 > CAPITOL55 is a multipurpose cultural and events venue in Rho, just outside Milan, Italy. It has facilities for exhibitions, music events, workshops, meetings and catering.
-
-Apparently they also offer catering.
 
 ---
 

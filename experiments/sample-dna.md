@@ -2,31 +2,31 @@
 
 *Digitakt II × Syntakt · Elektron Crossbreed*
 
-I asked one of the [eight agents](capitol-55.md) to find the smallest useful thing my two boxes could do together in Song Mode.
+As part of [Capitol 55](capitol-55.md), I asked a Codex agent for the simplest useful way to connect my Digitakt II and Syntakt in Song Mode.
 
 It came back with a perfectly sensible way to use the Digitakt to move the filter on the Syntakt. One cable. No firmware changes.
 
 > **Me**\
 > Think much bigger. DSP level if possible.
 
-## What if the Syntakt could borrow the glass?
+## One pattern, five samples
 
-Say there’s a recording of a glass being struck in the sample pool on my Digitakt. I want to take the way it rings and give that to a synth on the Syntakt. Then halfway through the song I want to swap the glass for a kalimba and leave the pattern alone.
+I wanted to record a glass on the Digitakt and get MATTER, a synth on the Syntakt, to ring like that glass. Halfway through a song I wanted to switch to a kalimba without changing a single note.
 
-So we tried it offline with one pattern and five different bodies.
+We tried five sounds on the computer.
 
 **Glass → kalimba → metal → guitar chord → speech**
 
-Same notes, same rhythm, same little impulse hitting each body. The Syntakt’s MATTER engine made the sound. None of the original recordings were mixed in.
+Same notes, rhythm and attack each time. MATTER generated all the audio. We used the recordings to work out which frequencies should ring and how fast they should die away.
 
-The description of each body fitted into **68 bytes**. Even the speech one, although all we got out of that was the colour of a voice frozen at one instant. Nobody said anything.
+Each sound took **68 bytes**. With speech, that captured the resonances of a single instant. That’s enough to model the resonances at that moment, but it leaves out how they change as someone speaks.
 
-Then we turned the whole thing off and ran all five again. Exactly the same audio five times.
+With Sample DNA switched off, all five tests produced identical audio.
 
-## Where it got to
+## Where I left it
 
-The Syntakt side got as far as an experimental firmware build with a MIDI receiver. The tests ran offline. Getting the Digitakt to prepare and send the bodies itself, save them and remember which ones went with which project was still unfinished.
+We got as far as a Syntakt firmware build with a MIDI receiver. All the tests were offline.
 
-I’d quite like to turn both boxes off for the night and still have the right glass in the morning.
+The Digitakt still needs to analyse the samples, send the results over MIDI and save them with the right project.
 
-[Back to the lab](README.md) · [Doing it on the Digitakt alone](resonant-grafting.md)
+[Back to the lab](README.md) · [Resonant Grafting on Digitakt II](resonant-grafting.md)

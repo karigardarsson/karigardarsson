@@ -1,26 +1,26 @@
 # Bang goes to France
 
-*Digitakt II · +Drive browser*
+*Digitakt II · [About the +Drive Browser](../drive-browser.md)*
 
-I was making a little Windows app for browsing the samples on my Digitakt. For the first proper transfer I picked a percussion sample called **Bang 122** and sent it to a folder called **Chords**.
+I built a Windows app to browse the samples on my Digitakt II’s internal drive, the +Drive. For the first transfer I sent a percussion sample called **Bang 122** from the PC to a folder called **Chords**.
 
-[Mr. Modular](mr-modular.md) had read the whole thing back and checked the audio, both channels, the sample rate, the length and the header. I had the Digitakt.
+Did I mean to put a percussion sample in Chords?
+
+I did.
+
+I checked the sample on the Digitakt. In the [Modular+](mr-modular.md) session, Codex read it back and compared both channels, the sample rate, the length and the file header with the original.
 
 > **Me**\
 > BANG!
 
-> **Mr. Modular**\
+> **Modular+ · Codex**\
 > BANG! 💥😄
 
-He also wanted to know if I’d meant to put it in Chords.
+## Saving a WAV on the PC
 
-I had.
+The transfer check already read the audio back. I wanted a button that would save it as a WAV on the PC.
 
-## The return flight
-
-Since we could already read the audio back to check it, I wanted a button to take a sample off the Digitakt and save it as a WAV on the PC.
-
-The first couple of attempts failed. Eventually I had Bang on the PC, so naturally I sent him straight back under the name `roundtrip test`.
+It took a couple of tries. Once I had the WAV, I sent it back to the same folder as `roundtrip test`.
 
 > **Me**\
 > THE DATA HAS FINALLY GONE INTERNATIONAL!!
@@ -31,16 +31,16 @@ The first couple of attempts failed. Eventually I had Bang on the PC, so natural
 > **Me**\
 > I can’t see him on the list. He should be right below the red wine. He’s gone to France.
 
-There really is a sample in that folder called **Red Wine 8**.
+The sample I expected to see it next to was called **Red Wine 8**.
 
-I clicked **Show on +Drive** and there he was, between Red Wine 8 and Space Cadet 3. The audio and the header matched.
+I clicked **Show on +Drive** and there was `roundtrip test`, between Red Wine 8 and Space Cadet 3. The transfer had worked. The list hadn’t caught up. The audio and the header matched.
 
 > **ChatGPT**\
 > Bang made it home in one piece. The arrivals board was running behind.
 
-## A bit later
+## The tail of the sample
 
-ChatGPT suggested I might finally try using Bang in a song. Keep the hit on one track, zoom in on the tail on another and see if there was a little bit in there I could play as a note.
+ChatGPT suggested I might finally try using Bang in a song. Keep the hit on one track and see if I could get a playable note out of the tail on another.
 
 > **Me**\
 > Haha what if we made a whole instrument out of the tail of Bang? Poor bastard goes to France and comes home a synth. Let’s play around with that a bit. I can’t be bothered making music. I’m thirsty for firmware haha

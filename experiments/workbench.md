@@ -4,75 +4,75 @@
 
 ## SY PATCH
 
-A semi-modular FM synth on the Syntakt. Two routing slots, 25 choices apiece. `E>FM` sends the decay envelope to FM depth. `L>P2` sends the LFO to the pitch of the second oscillator.
+A semi-modular FM synth on the Syntakt. Two routing slots with 25 options each. `E>FM` sends the decay envelope to FM depth. `L>P2` sends the LFO to the pitch of the second oscillator.
 
-**Playing it**, I kept having to look up the abbreviations. Here’s what I wrote when we were discussing the layout.
+I kept having to look these up while I was playing.
 
 > I’m fine with loads of options as long as I can learn my way around it and understand the connections.
 
-I like learning a synth. I wanted to keep the routing possibilities and make the connections easier to read.
-
 ## Modular Synth Lab 01 · Digitakt II
 
-For comparison, here’s how one of the connections reads on the other box.
+Here’s what a connection looks like on the Digitakt experiment.
 
 **FILTER → Cutoff source → OSCILLATOR 2**
 
-A selects the module, B selects the control, C changes it. Start with two sines and a mixer, then patch in a wavefolder, a filter and some movement.
+A picks the module, B picks the control and C changes it. I can start with two sine waves and a mixer and patch in a wavefolder, a filter and some modulation.
 
-**In the emulator** the panel and signal path both worked. I still want to find out how quickly I can make a patch I like with those three knobs.
+The controls and audio routing worked in the emulator. I’d like to see how fast I can patch something up with those three knobs on the Digitakt.
 
 ## SY ANCESTOR
 
-Playing a note changes the thresholds and connections inside twelve little switching cells. The next note gets the instrument the last note left behind. Turn RATE down to zero to keep it there.
+Each note changes the thresholds and connections in twelve switching cells. The next note starts with whatever the last one did to them. Set RATE to zero to keep a sound you like.
 
-**Software tests** covered inheritance, reset and recall. Whether the changes between notes sound musical or just crackle is still open.
+We tested that in software along with reset and recall. I still want to hear if the changes sound any good or if it just crackles.
 
 ## SY ORIGAMI
 
-Two ringing strips. While a note is still going, join them into one loop, split them or feed them back into one another. The idea was to keep the energy already in the strips when the connections change.
+Two vibrating strips. While a note’s playing I can join them into a loop, split them or feed them back into each other. I wanted them to keep ringing while I did that.
 
-**In the emulator** the held note survived the rewiring. The sound and the feel of turning that knob on the Syntakt are still open.
+The note kept going in the emulator. I still need to try it on the Syntakt.
 
 ## SY SYMBIOSIS
 
-Two neighbouring MATTER tracks excite each other’s resonators with their actual audio. There’s about two thirds of a millisecond of delay each way. Both tracks have to agree to this.
+I can route the audio from two neighbouring MATTER tracks into each other’s resonators. Both tracks have to agree to this. I switch it on for each one separately. The audio takes about two thirds of a millisecond to travel each way.
 
-**Software tests** passed for the paired voices. I haven’t established how much else I can get away with running alongside them on the box.
+The pair worked in software. I don’t know how much else I can run alongside them on the Syntakt yet.
 
 ## Song Mutations
 
-Make another arrangement from the same patterns. Let me listen to a take before I decide whether to keep it.
+I wanted to try different arrangements of the same patterns and hear each take before deciding whether to keep it.
 
-**On my Syntakt** I generated TAKE A, started it and got a hi-hat that went on indefinitely. STOP did absolutely nothing. I had to switch the Syntakt off. Codex found a bug at the end of a song. We never established whether it caused the freeze. I parked that build.
+On my Syntakt I generated TAKE A, started it and got a hi-hat that went on indefinitely. STOP did absolutely nothing. I had to switch the Syntakt off.
 
-[Where those last four came from](capitol-55.md)
+Codex found a bug at the end of a song. We never established whether it caused the freeze. I parked that build.
+
+[How these four Syntakt experiments started in Capitol 55](capitol-55.md)
 
 ## FM-1 DEV
 
 A bank of eight resonances and four operators with all sixteen possible connections between them. The Windows version uses the same synthesis code as the instrument.
 
-**On the FM-1** I heard both engines and checked note release on the phase network. The editor has 176 parameters, so there’s plenty left to try.
+I heard both engines on the FM-1 and checked note release on the phase network. The editor has 176 parameters, so there’s plenty left to try.
 
 [What happened when we got to engine 49](engine-49.md)
 
 ## MUTANT · Bodies, strings and contact
 
-What changes if the thing hitting a string is harder? What if I hit it a little further along, or let another string pick up the vibration?
+What happens if I hit a string with something harder? Or hit it further along? How much of that can I get a second string to pick up?
 
-**Seventeen comparisons on the computer.** There are also studies of bowing, material loss and lots of very small collisions. These were individual sound experiments. The [Syntakt machine with the same name](drum-mutants.md) has two moving rails.
+I ran seventeen comparisons on the computer. I also tried bowing, damping and lots of tiny collisions. The [Syntakt machine with the same name](drum-mutants.md) is a separate experiment with two moving rails.
 
-## Where did frame five go?
+## FM-1 updates · the missing fifth message
 
-An FM-1 update could lose the fifth message in a run of 32. It arrived between two checks, just in time for a part of the program that had never seen it to take it away.
+An FM-1 update could lose message 5 out of 32. It arrived between two checks and got cleared before the code waiting for it saw it.
 
-**In the emulator** leaving late arrivals alone until the next pass got all 32 through the same cold reload.
+We left late messages for the next pass. All 32 got through on the same cold reload in the emulator.
 
 ## The restore tool
 
-I had bits of experiments scattered all over the place. This puts the source files back together in a fresh folder and checks each one against the saved copy.
+I use this tool to collect the source files for an experiment from several folders, restore them in a fresh folder and check each one against the saved copy.
 
-**Tried on 108 real files.** It restored them and refused to write over a folder that already existed.
+I tried it with 108 files. It restored the lot and refused to overwrite an existing folder.
 
 ---
 

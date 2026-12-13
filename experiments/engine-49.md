@@ -2,7 +2,7 @@
 
 *FM-1 · MOSAIC*
 
-I went to have some fish pudding for dinner and came back to find that the new Codex chat had picked up where the last one left off and finished the MOSAIC-48 firmware build.
+MOSAIC is a collection of synth engines for the FM-1. I went to have some fish pudding for dinner. When I got back, a new Codex session had picked up where the previous one left off and finished the firmware build with 48 engines.
 
 I mentioned this to ChatGPT.
 
@@ -12,7 +12,7 @@ I mentioned this to ChatGPT.
 
 ## Breeding sounds
 
-With 48 different synth engines I had quite a lot of knobs to play with. I wanted to pick two sounds I liked and see what I’d get if I bred them. Sound Breeder could do that, make little mutations and let me listen to the results side by side.
+With Sound Breeder I could pick two presets I liked, breed them, make a few mutations and listen to the results side by side.
 
 There’s a limit to how weird you can get with that. Somewhere in there somebody has already decided what the knobs do.
 
@@ -20,22 +20,52 @@ So what if I could breed **that**?
 
 ## Engine Genesis
 
-Now a descendant could have a different kind of oscillator. An envelope could behave differently, a modulation source could end up connected to something else, or a bit of sound could find its way back into the circuit a little later.
+Engine Genesis could change the oscillator itself, how an envelope worked or where a modulation source was connected. It could also feed some of the audio back in with a delay.
 
-One of the descendants had sixteen connected parts. The closest thing we could find in the original 48 was Bowed String. We kept the approximation so I could try it alongside the actual descendant.
+One result had sixteen parts wired together. We got as close as we could with Bowed String from the original 48 engines and kept that preset for comparison.
 
-I wanted the actual descendant on the FM-1.
+I wanted to play the new engine itself on the FM-1.
 
-We took that one, **Recursive Descendant**, and built a version in C that could run by itself. Across nine tests the audio matched the original Genesis version down to the last bit. That was on the computer. Then it got its own place on the FM-1 as engine 49, with another 32 presets.
+We took that one, **Recursive Descendant**, and made a standalone version in C. In nine tests on the computer the audio matched the Genesis version down to the last bit. It went on the FM-1 as engine 49 with another 32 presets.
 
 ## The listening test
 
-My notes on the first sounds were along the lines of “dark, deep, rough” and then something about the fat green plague guy.
+I tried the first presets on my FM-1. I couldn’t tell yet whether it was the engine I didn’t like or just the sounds we’d made for it.
 
-Which is how the next round of sound design ended up filed under
+*From the chat, translated from Icelandic.*
 
-**MOSAIC-49 — GIVE NURGLE A SECOND CHANCE**
+> **Me · 00:18**\
+> Yeah, they sound kind of like what I imagine those fat green plague guys in Warhammer 40K sound like haha. And yeah, I’ve got DSP fatigue.
 
-Six more patches. Those could go over USB MIDI, thank God.
+> **ChatGPT**\
+> Engine 49 sounds like Nurgle clearing his throat through a broken synth. 😂
+
+> **Me · 10:20**\
+> Btw I haven’t completely written Nurgle off. We could get into some pretty disgusting stuff together if he shows us something haha
+
+> **Me · 10:27**\
+> Yeah, better take a look at the creature.
+
+I was about to send Codex the brief for a second batch of presets.
+
+> **Me · 10:35**\
+> Yeah, maybe tell it the last presets sounded really deep and way too TOM WAITS in a bad way, if that’s possible.
+
+**MOSAIC-49 - GIVE NURGLE A SECOND CHANCE**
+
+I wanted to hear what else the same engine could do. Brighter sounds, more space, something I could play further up the keyboard. We left this in the brief.
+
+> Preserve one deliberately grotesque Nurgle patch.
+
+Six more patches. Those could go over USB MIDI, thank God. No need to rebuild the firmware.
+
+| FM-1 user slot | Patch |
+| --- | --- |
+| 10 | Clearwater |
+| 11 | Kite |
+| 12 | Glass Tines |
+| 13 | Floor Plan |
+| 14 | Murmuration |
+| 15 | **Nurgle** |
 
 [Back to the lab](README.md) · [Project Darwin](darwin.md)

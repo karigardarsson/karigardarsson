@@ -4,63 +4,65 @@
 
 ## DUM
 
-I wanted a soft bottom end with a dry bite. I left the synthesis method open. The bass note holds steady while a handful of harmonics die away separately. BITE sets how hard they hit and LIFE sets how long they hang around.
+I wanted a soft low end and a dry bite. Codex chose the synthesis method. The bass note holds steady while the harmonics fade at different rates. BITE sets how hard they hit and LIFE sets how long they last.
 
-**On my Digitakt** it was surprisingly versatile straight away. I liked the waveform display too. And the name’s staying.
+I was surprised how much I could get out of DUM on the Digitakt. I liked the waveform display too.
 
 ## Tine Keys
 
-I wanted the metal at the front of an electric piano note and a warm sound I could keep playing once the attack had died away.
+I was after an electric piano. A metallic attack with a warm note underneath it.
 
-**On my Digitakt** the controls worked. What I heard was mostly a bell. The part I’d like to work on is what happens *after* the ding.
+The controls worked fine on my Digitakt. What I got was mostly a bell.
+
+DING. And then what?
 
 ## Móða
 
-A lead with a little break in the opening of the note. One big moving line on the screen shows how it settles into the held sound.
+A lead that cracks a bit at the start of the note. One big line across the screen shows the shape of the note as I play it.
 
-**On my Digitakt** I could see the contour moving, but the demo told me very little about how I’d use the lead. I wanted to hear it in a beat with DUM and Tine.
+I could see it moving on the Digitakt. I couldn’t tell much from the demo though. I wanted to hear it in a beat with DUM and Tine.
 
-## Eitt ding
+## DUM, Tine and Móða together
 
-I asked for all three sounds to stay exactly as they were. ChatGPT suggested a slow, slightly crooked beat with Móða coming in late. It did occur to me that the bell might actually be the best one.
+I wanted to hear the three sounds together in a 64-step pattern before changing any of them. ChatGPT suggested a slow, slightly wonky beat with Móða coming in late.
 
-**In the emulator** Codex got all three playing together at 78 BPM. Móða cracks on step 52. In the entire 64-step pattern Tine gets one note, on step 35.
+Codex ran the pattern in the emulator at 78 BPM. Tine gets one note, on step 35. Móða comes in with a crack on step 52.
 
 ## Amiga MOD
 
-I asked if we could actually get ProTracker going on the Digitakt. Codex used the audio path from DUM to get a little four-channel MOD player onto track 8. One trig plays a whole 64-row pattern.
+I wanted to play ProTracker files on the Digitakt. Codex used DUM’s audio path for a four-channel MOD player on track 8. One trig plays a whole 64-row pattern.
 
-**On my Digitakt** the first tune sounded like the amp had packed up before the show started. It sounded the same in the comparison test. We left the player alone and changed the tune to *Wire Riot*. That worked on the box. The player only handles a small subset of tracker commands.
+The first tune sounded like the amp had packed up before the show started. It sounded exactly the same in the comparison test. So we left the player alone and changed the tune to *Wire Riot*. That worked on my Digitakt. It only supports a handful of tracker commands so far.
 
 ## Motion Tape
 
-Take a rattle, pick out the hits and follow the way its energy and brightness change. Use those movements to play the twelve resonators from [RG](resonant-grafting.md). Leave the recording itself out of the mix.
+Motion Tape takes the hits, volume changes and brightness of a rattle recording and uses them to play the twelve resonators in [Resonant Grafting](resonant-grafting.md). The rattle itself stays out of the mix.
 
-**Test build.** Pitch and speed are independent. The movement can take 16, 32, 64 or 128 steps. I have software tests for this one and no listening notes from the box.
+In the test build I can stretch that out over 16, 32, 64 or 128 steps without changing the pitch. I’ve got software tests for this one and no listening notes from the Digitakt.
 
 ## TIME FOLD
 
-Instead of slowing the whole note down, squeeze one part of each cycle and give the time back somewhere else in the same cycle. The next cycle remembers some of that bend.
+I wanted to slow down part of a waveform and speed up the rest so the pitch stays the same. Some of that bend carries over into the next cycle.
 
-**Software tests passed**, including sixteen tracks starting together in the emulator. How much room that leaves on a busy Digitakt is still open.
+The software tests passed. I got all sixteen tracks to start together in the emulator. I still don’t know how much CPU that leaves on the Digitakt.
 
 ## Future Echo
 
-Hold a note. Just before the next chord lands, the upper harmonics of the held note start leaning towards it.
+Hold a note and the upper harmonics start moving towards the next chord just before it plays.
 
-**Computer test.** Same performance twice, two different chords coming up. There was already a difference before either chord played. With anticipation at zero the difference disappeared. The firmware build was still experimental.
+We ran the same part twice on the computer and changed the chord coming up. The audio was already different before we got to the chord. Set anticipation to zero and the difference disappeared. I got as far as an experimental firmware build.
 
 ## Spectral Canvas
 
-Draw a sound with the trig keys. Sixteen keys, two banks, 32 partials. Give the attack its own shape and decide what stays behind as the sound decays.
+I used the sixteen trig keys to draw a sound. Two banks give me 32 partials. I can set up one shape for the attack and another for the tail.
 
-**In the emulator** the editor worked and four tracks played in a short mixer test. The emulator still had to fake part of the wait for a sound to load. I wouldn’t call the browser ready on that evidence.
+The editor worked in the emulator and four tracks played together in a short mixer test. We still had to fake part of the loading time, so I don’t know how well the browser works on the box.
 
 ## AMBIENT
 
-One twelve-second loop of D, A and E, left to run for four minutes. BREATHE opens the filter as the level rises. DRIFT lets two movements wander separately. With BLOOM the reverb send peaks a little after the sound opens up.
+I left a twelve-second loop of D, A and E running for four minutes. BREATHE opens the filter as the level goes up. DRIFT lets two modulations run independently. With BLOOM the reverb send peaks a bit later.
 
-**Computer demos only.** The movement came from the code. The filter and space were simulated. The compiler wouldn’t start, so that particular experiment ended before I had anything to put on the Digitakt.
+That was on the computer with a simulated filter and reverb. The modulation came from the actual code. I couldn’t get the compiler to start, so that’s as far as I got.
 
 ---
 

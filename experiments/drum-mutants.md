@@ -2,9 +2,9 @@
 
 *15 November 2026 · Syntakt*
 
-I’d forgotten about these. I went looking for the six drum engines recently and found the conversation where we came up with them.
+I went back through my Syntakt notes looking for six drum synths I’d started in November. I’d forgotten what else was in that conversation.
 
-It was the same Sunday as [Capitol 55](capitol-55.md). By the afternoon I’d had quite enough of reading research reports.
+It was the same Sunday as [Capitol 55](capitol-55.md). I’d spent the morning running Codex experiments and by the afternoon I was sick of reading research reports.
 
 **18:01**
 
@@ -16,13 +16,13 @@ It was the same Sunday as [Capitol 55](capitol-55.md). By the afternoon I’d ha
 > **ChatGPT**\
 > 18 SOUND ENGINES. THREE DEPARTMENTS.
 
-Apparently the drums were one department.
+The three groups were Drum Mutants, Beautiful Monsters and Impossible Machines. Six synths in each.
 
 ## The six drums
 
 ### SKIN
 
-A circular drum skin. Hit it near the middle, then move the stick out towards the rim. The position changes which parts of the skin vibrate. Tension, stiffness and damping take care of the rest.
+Hit the skin in the middle, then move the stick towards the rim. That changes which parts of the skin vibrate. You can adjust the tension, stiffness and damping.
 
 ### BUBBLE
 
@@ -30,7 +30,7 @@ Four bubbles share the same bit of imaginary liquid. When one changes size it af
 
 ### FRACTURE
 
-Hit it hard enough and you damage it a little. Parts of the material change pitch as the cracks accumulate. Put four identical hits on a track and by the time you get to the fourth one you can be hitting a different object.
+Hit it hard enough and it cracks. The cracks change the pitch in different parts of the material. Four identical trigs in a row can give you four different sounds.
 
 The damage lives in RAM. Reload the sound and you get a fresh one to break.
 
@@ -40,7 +40,7 @@ Up to twelve particles bouncing off each other and the walls of a container. The
 
 ### PRESSURE
 
-A little chamber full of compressed air, a valve and a tube. You decide how much air is in there, how far the valve opens and how unstable the flow gets.
+A chamber full of compressed air, a valve and a tube. You control the pressure, how far the valve opens and how unstable the flow gets.
 
 ### SPRING
 
@@ -74,13 +74,13 @@ Four masses linked by springs, with stops they can bang into. You can change how
 
 By December all eighteen engines were in my personal Syntakt builder. I sat down to make some music.
 
-Remember “I can get to them later”? The word I used in Icelandic was *seinna*.
+In that first message, the Icelandic word I used for “later” was *seinna*.
 
 I’d finally made it to **SEINNA** without even noticing. I only spotted it when I went back through the old chats.
 
-And all eighteen had landed on poor [Mr. Modular](mr-modular.md), the Codex agent who’d only just finished untangling Song Morph for me.
+I was testing all eighteen together in [Modular+](../modular-plus.md), my Syntakt firmware builder.
 
-The six original drum builds had passed 258 software checks between them. Here’s what I sent him when I tried the drums together on my Syntakt.
+The six original drum builds had passed 258 software checks between them. Then I tried them together on my Syntakt.
 
 > **Me**\
 > Hey, Skin is silent.\

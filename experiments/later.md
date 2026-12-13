@@ -2,19 +2,19 @@
 
 *Syntakt · November 2026*
 
-I found another three experiments filed under a slightly different spelling of “look at later”.
+I found another three experiments filed under a slightly different spelling of “look at later”. Two make sounds and the third writes notes for another track.
 
 ## CREATURE
 
-A little artificial throat. You can change the vowel, how firmly the vocal folds close and how much air gets through. The fourth knob is called **LIFE**.
+An artificial throat. You can change the vowel, how firmly the vocal folds close and how much air gets through. The fourth knob is called **LIFE**.
 
 ## BIFURCATION
 
-An oscillator driven hard enough that it can stop repeating itself. The interesting bit is right around the point where it starts to lose the plot. There’s a knob for that too. **EDGE**.
+Push the oscillator hard enough and the waveform stops repeating. I wanted a knob right where it starts to lose the plot. **EDGE**.
 
 ## MOTIF GHOST
 
-A sequencer tool that listens to the shape of an existing phrase and looks for places to answer it.
+I wanted the Syntakt to listen to a phrase on one track and come up with a reply on another.
 
 - **Pocket** slips quieter notes into the gaps.
 - **Answer** fits a shortened, reversed version of the phrase into the longest rest.
@@ -22,7 +22,7 @@ A sequencer tool that listens to the shape of an existing phrase and looks for p
 
 You can audition the reply before committing it to an empty track. If you keep it, the new notes are ordinary Syntakt sequencer notes you can edit.
 
-All three reached experimental builds and software tests. I haven’t established how well they play on the hardware.
+I got all three built and tested in software. I still need to hear what they’re like on the Syntakt.
 
 ---
 

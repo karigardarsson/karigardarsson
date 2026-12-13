@@ -8,57 +8,53 @@
 > **Me, 09:05**\
 > GRLAB is actually great. SampleLAB and GRLAB shipping together.
 
-So that was the naming sorted.
-
 ## Can I see the grains?
 
-When the first redesign came back I had a screen full of perfectly useful information.
+GRLAB is a granular synth for the Digitakt II. It plays tiny pieces of a sample, called grains, on top of each other. The first CLOUD screen showed every value I needed.
 
 > **Me**\
 > This just looks like a spreadsheet. A list of letters and numbers. Not exactly inviting.
 
-I was looking at **SIZE** and **DENSITY**. We were talking about grains. Why couldn’t I just have a little spray of pixels that got bigger and denser?
+If I turn up **SIZE**, make the dots bigger. If I turn up **DENSITY**, give me more dots. I wanted to see what the grains were doing.
 
-<a href="media/grlab-flux-spread.png"><img src="media/grlab-flux-spread.png" width="384" alt="FLUX with a guitar sample. SPREAD is set to 25% and the description reads Companion separation."></a> &nbsp; <a href="media/grlab-cloud.png"><img src="media/grlab-cloud.png" width="384" alt="CLOUD on the same guitar sample. FIELD is set to FOLD and the grains fan out from the centre."></a>
+<a href="media/grlab-flux-spread.png"><img src="media/grlab-flux-spread.png" width="304" alt="FLUX with a guitar sample. SPREAD is set to 25% and the description reads Companion separation."></a> &nbsp; <a href="media/grlab-cloud.png"><img src="media/grlab-cloud.png" width="304" alt="CLOUD on the same guitar sample. FIELD is set to FOLD and the grains fan out from the centre."></a>
 
 *Same guitar, both engines. FLUX in black with SPREAD selected, CLOUD in white with FIELD set to FOLD.*
 
-The next problem was that I wanted to see position just as much as size and density. And speed. And I still needed to know which of the eight knobs I was about to turn.
+Then I wanted to see the position and speed as well. I still had to fit the labels and values for eight knobs on there.
 
-I liked the circle. I also managed to make the whole thing ridiculously crowded. One of my notes from the time is basically me asking for bigger pixels and then explaining why the pixels really didn’t need to get that big.
+I liked the circle. It got ridiculously crowded though. At one point I was asking for bigger pixels and then trying to explain that I didn’t mean *that* big.
 
-## The guitar
+## Pitch
 
-The fun part for me was how far I could get from the original guitar and still have something of it left.
+I kept using the same guitar sample to see how far I could take it and still hear the guitar.
 
-GRLAB ended up with two grain engines, FLUX and CLOUD. Then there was the question of where the pitch of each grain should go. I’d got as far as something that played quite nicely in tune and found myself wanting it to do something else.
+GRLAB has two grain engines, FLUX and CLOUD. I got the grains playing in tune, then I wanted to move the pitch around without snapping every grain to a note on a scale.
 
-With **FIELD** you give the pitches room to move. They can drift, orbit or fold back within the range you set. You can have a pitched centre without asking every little grain to pick a note from a scale.
+With **FIELD** I can set the pitch range and choose how the grains move around in it. They can drift, orbit or fold back on themselves.
 
 That’s what “Continuous pitch field / No scales” means on the screen.
 
-## What my hands were doing
+## Why B and C?
 
-I once tried to explain how I design things to a chat that was curious about how my head works. I ended up walking it through GRLAB, screen by screen.
+On both screens, knob **B** picks the effect and **C** changes its value or switches it on and off. I can move between those two knobs without covering the screen with my hands. **D** still opens the sample pool.
 
-Look at **B** and **C** on those two screens. B picks the effect. C changes its value or switches it on and off. I can go back and forth between those two without my hands getting in the way of the display. D still opens the normal sample pool. The little description on the right stays in the same place, which was occasionally a pain in the arse to make fit.
+I wanted the description on the right to stay in the same place for every effect. Getting some of those to fit was a pain in the arse.
 
-What bothered me when I played was having to go digging through the effects to switch engines. I wanted to try putting that on a press of H. I also kept meaning to put the things I used most at the beginning of the list.
-
-Those were still on my list the night I was showing it off.
+When I played it, I had to scroll through the effects just to switch between FLUX and CLOUD. I wanted to try switching engines by pressing knob H and moving the effects I used most to the top of the list.
 
 ## The knob I wanted to get rid of
 
-FIELD did something for me that random pitch and jitter hadn’t. I always pictured ORBIT and FOLD dancing with the grains. I’m not sure I could tell you exactly who was leading.
+I’d tried random pitch and jitter. I liked what ORBIT and FOLD did a lot more.
 
 > **Me, 23:36**\
 > I suspect Codex went home tired quite a few times on this project. He kept having to rearrange the physics way down in the DSP … and sometimes put it all back again haha.
 
-Every now and then, especially with SPREAD, one tiny, horribly high grain would get out. I loved what the rest of them were doing. I just wanted that little fucker to calm down.
+Every now and then, especially with SPREAD, one grain would come out absurdly high. I wanted to turn that one down and leave the others alone.
 
-So we put in HIGH. We got LOW as well because Codex insisted. I don’t think I ever needed it in the other direction.
+We added **HIGH** to set an upper limit on grain pitch. Codex suggested a lower limit too. I don’t think I ever needed **LOW**.
 
-I could try different samples, find the upper limit that worked by ear and then, ideally, take HIGH off the panel and leave it at that value.
+The plan was to try a bunch of samples, find the highest setting that still sounded good, then leave it there and get rid of the knob.
 
 > **Me, 00:05**\
 > And this is also a way for me to hard-code something, because I’m not exactly the one writing the code. […] I’d been waiting to show you this but I couldn’t really do it without showing you the process.

@@ -1,29 +1,31 @@
-# Mr. Modular and the H button
+# Modular+ and the H button
 
 *5 December 2026 · Syntakt*
 
-I have a Codex chat I call Mr. Modular. He gets the delightful job of making all the things I’ve asked for in my other chats work together on the same box.
+[Modular+](../modular-plus.md) is the builder I use to put several mods on my Syntakt at once. I use a Codex session with the same name to work out how they fit together.
 
-On their own they can all have the H button.
+The Syntakt has eight knobs labelled A to H. You can press them too. I’d used a press of H as a shortcut in several mods I’d developed separately. Once they were running together, which one should open?
+
+Every time we tried to sort that out, we ended up back in Song Morph, a mod for changing settings as a song plays.
 
 ## 03:42
 
 > **Me**\
 > Hahahaha fucking SONG MORPH AGAIN!!!
 
-> **Mr. Modular**\
+> **Modular+ · Codex**\
 > We pull one strand of spaghetti out of the pot and it always says SONG MORPH at the other end. I’m starting to think this is job security for me.
 
 > **Me**\
 > You’ll still be on the scrap heap trying to untangle Song Morph!
 
-> **Mr. Modular**\
+> **Modular+ · Codex**\
 > You’ll find me there in 2047 with a rusty Syntakt and a knitting needle. “Kári, I think I’ve figured out who owns the H button.”
 
 > **Me**\
 > Haven’t I always been good to you? Will you be on my side?
 
-> **Mr. Modular**\
+> **Modular+ · Codex**\
 > I’ve been on your side for ages, Kári. You hold the box and I hold the clipboard.
 >
 > But when you come to pick me up from the scrap heap in 2047, please don’t say “I was thinking … can we hook Song Morph up to this?”
@@ -33,7 +35,7 @@ On their own they can all have the H button.
 > **Me**\
 > I promise. I’ll tuck you under my arm and we’ll take on the robozombies together!
 
-> **Mr. Modular**\
+> **Modular+ · Codex**\
 > Deal. I’ll bring the clipboard, you bring the box. If the first robozombie screams “FUNC+H!” we’ll know who sent it.
 
 ## 05:36
@@ -41,13 +43,7 @@ On their own they can all have the H button.
 > **Me**\
 > Sooooo … I was thinking … can we hook Song Morph up to **Scene Orbit**? And the rest?
 
-> **Mr. Modular**\
+> **Modular+ · Codex**\
 > THERE it is 😂
 
-And off he went to look at the code.
-
-When I told another chat about this, it pointed out that I’d only promised I wouldn’t ask him **on the scrap heap in 2047**.
-
-Technically the promise still stands.
-
-[The eighteen synths I also sent him](drum-mutants.md) · [Back to the lab](README.md)
+[The eighteen synths](drum-mutants.md) · [Back to the lab](README.md)

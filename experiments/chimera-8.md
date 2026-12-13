@@ -5,28 +5,26 @@
 > **Me**\
 > I wonder if you could fake polyphony on the Digitakt.
 
-A couple of messages in, I’d already added a condition.
-
 > **Me**\
 > I was sort of hoping to avoid using four tracks.
 
 > **Me, two messages later**\
 > Look, I don’t know why but I just don’t like the idea of using four tracks. I hardly ever use all sixteen anyway haha
 
-Say I’ve got a chord on step 5 and I want the top note to hang on a little longer. I’d quite like to hold down step 5 and do that.
+CHIMERA 8 lets me put up to eight notes on one sequencer step, or trig, on a single track. If the top note of a chord on step 5 is too short, I want to hold step 5 and make just that note longer.
 
-That’s more or less where we ended up. In the grid editor you hold the trig and press **YES**. A picks one of eight notes. B, C and D give you pitch, velocity and length. The notes all move together if you nudge the trig.
+In Grid Recording, I hold the trig and press **YES**. Knob A picks the note. B, C and D set its pitch, velocity and length. If I nudge the whole trig, all the notes move together.
 
 ## Two of the same note
 
-Here’s a slightly awkward one. Play a C, play another C while the first one’s still ringing, then let go of the first one.
+Play a C, play the same C again while the first one’s still ringing, then release the first one.
 
 Which C stops?
 
 In the emulator the second one kept going. Live recording kept their separate lengths too. We saved the project, started a fresh emulator and played the chords back.
 
-The earlier DSP experiment had actually managed **sixteen** stereo voices on one track with the other fifteen tracks busy. The instrument we built around it went up to eight.
+The earlier DSP test ran **sixteen** stereo voices on one track with the other fifteen tracks busy. CHIMERA 8 went up to eight notes per trig.
 
-All of this was offline. By then [one of the eight agents I’d sent into the mines](capitol-55.md) had a say in whether I could call a build ready for the box. CHIMERA 8 still had three sets of checks outstanding.
+Those tests ran on the computer. I still had three sets of [firmware checks](capitol-55.md) left before I could try CHIMERA 8 on my Digitakt.
 
 [Back to the lab](README.md)

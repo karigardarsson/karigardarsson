@@ -2,30 +2,30 @@
 
 *Browser prototype and a Syntakt port*
 
-When I ask for a new synth, Codex has a habit of very proudly presenting me with a few WAV files. I’ve tried explaining that an awful lot of them sound like the same little computer trumpet to me.
+Codex often sends me WAV files of new synths. Quite a few of them sound like the same little computer trumpet to me.
 
 This time we had a bit of an argument about it. I wanted to find out what happened when I played the thing.
 
+I built a browser synth to hear what would happen if every note I played changed the way the next one sounded.
+
 ## The one I kept
 
-Two ideas from [Project Darwin](darwin.md) ended up in a browser instrument. A pitched string pushes against a body that can rearrange its own internal connections. The body pushes back. You can change the contact between them, how easily the body changes and how long it takes for the disturbance to travel each way.
+We combined two ideas from [Project Darwin](darwin.md) in a browser synth. A string pushes against a body and the body pushes back. I can change how hard they touch, how easily the connections inside the body change and how long it takes for the vibration to travel each way.
 
-Play a new note and you get a fresh string. The body is still in the state you left it in.
+Each new note gets a fresh string. They all share the same body, which stays the way the last note left it.
 
-That last bit is why I wanted a keyboard. If I like where the last note left things, I want to be the one who decides what to do to it next.
+I wanted to play it on a keyboard so I could choose the next note based on what I’d just heard.
 
 > **Me, after playing the browser version**\
 > It’s perfect. Weird enough, original, not too safe, not too pretty and very much my thing. Good thing we argued a bit at the beginning or I’d have ended up with another clean Moog.
 
-I asked for that exact version to be put somewhere safe.
+I kept a separate copy of that exact browser version.
 
 ## The Syntakt version
 
 > **Me**\
 > OK, this is the weirdest synth I’ve tried. The only thing coming out of it is crackling.
 
-The distortion could hang around even after I switched machines. The computer tests hadn’t reproduced that. I kept the working browser instrument and the failed port separate.
-
-I’m very glad I asked for that copy.
+The distortion sometimes carried on after I switched to another synth on the Syntakt. I couldn’t reproduce it in the computer tests. The browser version still plays the way I wanted.
 
 [Back to the lab](README.md) · [Project Darwin](darwin.md)

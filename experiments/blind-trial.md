@@ -2,15 +2,15 @@
 
 *14–15 November 2026 · Syntakt and Digitakt II*
 
-I had a fairly simple question. If I gave three Codex agents complete freedom to design a synth, how different would the three synths be?
+If I give three Codex agents the same instructions and let each one decide how to build the synth, do I get three different synths?
 
 I set up three separate workspaces with the same starting source and gave them exactly the same prompt. Then I did it again with three more agents on the Digitakt II.
 
-I nearly forgot to switch the memory settings over while I was setting up my beautifully isolated experiment.
+I nearly forgot to check the memory settings on those beautifully isolated sessions.
 
 ## Syntakt · PHOSPHOR
 
-The brief was *Living Harmonics*. I wanted a melodic instrument that could go from warm and rounded to bright and crystalline. They could pick any synthesis method they liked. The prompt ended with this.
+I called it *Living Harmonics*. I wanted a melodic synth that could go from warm and rounded to bright and crystalline. They could use any synthesis method they liked. I ended the prompt with this.
 
 > The judge does not know or care how many lines of DSP you wrote.
 >
@@ -24,9 +24,7 @@ The brief was *Living Harmonics*. I wanted a melodic instrument that could go fr
 | B | Three resonances driven by phase modulation. | Wobbly Glass rings like a fragile ghost. A was warm. This one’s cold. |
 | C | A sine underneath three evolving groups of harmonics. | Slow Aura. Ahhh, there it is. Like a ghost moving around a fat bass. |
 
-Reading my notes back, apparently I also have a fairly limited vocabulary for describing synthesizers.
-
-The engines really were different. What got me was how often I could find roughly the same sound in the next bank of presets. By the third one I was placing its glass sound halfway between two sounds from A and B.
+The engines were different. What surprised me was how often I could find almost the same sound in the next bank. By the third bank I had a glass sound that was somewhere between the glass sounds in A and B.
 
 To be fair, I’d asked all three for crystalline sounds. I’d also called the thing PHOSPHOR.
 
@@ -34,14 +32,14 @@ To be fair, I’d asked all three for crystalline sounds. I’d also called the 
 
 The second group had to turn a recording into a new instrument I could play across the keyboard. I ruled out simply pitching the sample up and down, ordinary granular playback and a generic resonator.
 
-All three came back with variations on extracting a changing set of harmonics from the recording and using that information to drive oscillators.
+All three tracked how the harmonics changed over time and used that to drive oscillators.
 
-One of the Digitakt experiments froze the box. Finding out what the emulator had missed became a job for [District 07](capitol-55.md).
+One version froze my Digitakt. I gave a separate Codex agent the job of finding out what the emulator had missed. That investigation became part of [Capitol 55](capitol-55.md).
 
 ## What I changed next
 
-This was six runs with two fairly opinionated briefs and one guy listening. I’d be careful about drawing conclusions from it.
+That was six runs with two fairly specific prompts and one guy listening. Make of that what you will.
 
-It did give me an idea, though. Instead of spending another evening trying to write a prompt that would make them surprise me, I could give the second agent something the first one had built and make it deal with the consequences.
+Then I thought, what if I just hand the second agent whatever the first one built and make it deal with the consequences?
 
 [Project Darwin →](darwin.md) · [Back to the lab](README.md)
