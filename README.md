@@ -70,6 +70,12 @@ I made a Windows firmware builder for each box. I can save the combination of mo
 
 ## Instruments
 
+### [Synthesis DNA](https://github.com/karigardarsson/synthesis-dna)
+
+I wanted to see if a sample could tell me how to wire up a synth. Pick a bit of a recording and you get five patches. You can throw the recording away afterwards.
+
+**[Play it in your browser](https://karigardarsson.github.io/synthesis-dna/)** · [54 seconds](https://github.com/karigardarsson/synthesis-dna#54-seconds)
+
 ### [GRLAB](experiments/grlab.md)
 
 I made a granular synth for the Digitakt II, then pulled it apart to get a smoother sound. I missed what the old one did to a piano loop. You can switch between the two while you play.
