@@ -48,9 +48,9 @@ The software tests passed. I got all sixteen tracks to start together in the emu
 
 ## Future Echo
 
-Hold a note and the upper harmonics start moving towards the next chord just before it plays.
+I held an A and changed the chord that was coming up next. We cut both recordings just before the chord. The A had already changed.
 
-We ran the same part twice on the computer and changed the chord coming up. The audio was already different before we got to the chord. Set anticipation to zero and the difference disappeared. I got as far as an experimental firmware build.
+[How Future Echo works](future-echo.md) · [The other way round, with Counterbody](counterbody.md)
 
 ## Spectral Canvas
 

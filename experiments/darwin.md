@@ -28,8 +28,8 @@ In the offline comparison the first 124,878 samples matched. At 48 kHz that puts
 
 ## What I kept
 
-B made **TWINSHUTTLE** and A made **COUNTERCLAIM**. I wanted to see if I could play something that combined the delay from one with the changing connections from the other.
+We took the string from B’s **TWINSHUTTLE** and the body from A’s **COUNTERCLAIM**. We put a delay in each direction between them and hooked the whole thing up to a keyboard.
 
-That became [Counterbody](counterbody.md).
+That became [Counterbody](counterbody.md). It has a button called *Vista augnablik*. I can save the exact moment I’m holding a note, try a few things, go back to that same moment and play something else.
 
 [Back to the lab](README.md) · [The blind trial](blind-trial.md)

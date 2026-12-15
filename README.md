@@ -14,7 +14,7 @@ I'm from Iceland. I make music and mods for the Digitakt II and Syntakt.
 
 *Emulator screens. I used the drum recording to supply the waveform for the SmartSlice screen.*
 
-If I want the snare on its own, [SampleLAB](https://github.com/karigardarsson/digitakt-ii-research/blob/main/sample-editing/samplelab.md) lets me trim it and save it to the **+Drive** or the project’s **sample pool**.
+I built an editor for new recordings, then wanted it for everything I already had on the +Drive. If I want the snare on its own, [SampleLAB](https://github.com/karigardarsson/digitakt-ii-research/blob/main/sample-editing/samplelab.md) lets me trim it and save it to the **+Drive** or the project’s **sample pool**.
 
 [Universal Zoom](https://github.com/karigardarsson/digitakt-ii-research/blob/main/sample-editing/zoom.md) goes up to 64×. [CFADE](https://github.com/karigardarsson/digitakt-ii-research/blob/main/sample-editing/cfade.md) smooths out the loop point.
 
@@ -72,19 +72,24 @@ I made a Windows firmware builder for each box. I can save the combination of mo
 
 ### [GRLAB](experiments/grlab.md)
 
-A granular synth for the Digitakt II. The first screen looked like a spreadsheet. I wanted to see the grains get bigger and the cloud get denser as I turned the knobs.
+I made a granular synth for the Digitakt II, then pulled it apart to get a smoother sound. I missed what the old one did to a piano loop. You can switch between the two while you play.
 
-<a href="experiments/grlab.md"><img src="experiments/media/grlab-cloud.png" width="256" alt="GRLAB CLOUD with a guitar sample"></a>
+<a href="experiments/grlab.md"><img src="experiments/media/grlab-flux-orbit.png" width="256" alt="FLUX on guitar"></a> <a href="experiments/grlab.md"><img src="experiments/media/grlab-cloud-orbit.png" width="256" alt="CLOUD on the same guitar"></a>
 
 ### [Resonant Grafting](experiments/resonant-grafting.md)
 
-On the Digitakt II, I load a recording of a piece of metal into **BODY**. It picks out twelve frequencies where the metal rings. I can then use a kick, a click or a rimshot from another sample to play those resonances.
+Two samples and twelve resonators on the Digitakt II. I can play the ringing part of a piece of metal with a rimshot, slow the rimshot down and keep playing the metal in tune.
 
 <a href="experiments/resonant-grafting.md"><img src="experiments/media/rg-metal-grit.png" width="256" alt="Resonant Grafting with METAL GRIT loaded"></a>
 
-### [Counterbody](experiments/counterbody.md)
+| [Counterbody](experiments/counterbody.md) · Browser | [Future Echo](experiments/future-echo.md) · Digitakt II |
+| --- | --- |
+| Play C C **G**. Now play C E **G**. What did the E do to the G? | Hold an **A**. Change the next chord in the sequencer. What happens to the A while you’re still holding it? |
+| The string is new. The body is still vibrating from the last note. | The sequencer knows what’s coming. I let the synth look. |
 
-A synth I play in the browser. Each note gets its own string. All the strings share one body, so the next note depends on what I just played.
+[Sample DNA](experiments/sample-dna.md) · I wanted to tap a glass, record it on the Digitakt and play a Syntakt synth that rings like the glass. Then change it to a kalimba halfway through the song.
+
+[Slice Instrument](experiments/patterns-and-songs.md#slice-instrument-01) · How far up the keyboard can I stretch one recorded piano note before I want another one?
 
 ## More projects
 
@@ -96,7 +101,7 @@ A synth I play in the browser. Each note gets its own string. All the strings sh
 
 [+Drive Browser](drive-browser.md) - I can browse samples on my Digitakt II, send WAVs from Windows and save samples back to the PC. The app reads each upload back to check the audio.
 
-[Pattern LAB, Garden and Song Mode](experiments/patterns-and-songs.md) - I use Song Mode a lot. If A01 comes up three times, Song Lab marks the rows 1/3, 2/3 and 3/3 wherever I haven't put a label.
+[Pattern LAB, Garden and Song Mode](experiments/patterns-and-songs.md) - How much of a song can I get out of A01 before I have to make a copy?
 
 ## Experiments
 

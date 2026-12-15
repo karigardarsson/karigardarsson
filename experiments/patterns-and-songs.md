@@ -2,21 +2,29 @@
 
 [All experiments](README.md) · [Digitakt sounds](digitakt-sounds.md) · [Syntakt and the workbench](workbench.md)
 
-I use Song Mode a lot. Each row tells the Digitakt which pattern to play and how often to repeat it. I wanted to see where I’d reused a pattern and change what happens on each repeat.
+I like writing in Song Mode. I get sick of copying patterns.
+
+Say I’ve got a bass line in A01. It comes in under the drums, disappears for a bit and comes back near the end. This time I want the filter to open over four repeats. Then I decide one of the bass notes is wrong.
+
+How many copies of A01 do I have to go and fix?
+
+I wanted to see how much of a song I could arrange with a handful of patterns. The first thing we did was put a number in an empty box.
 
 ## Song Lab X1
 
-Where else did I use this pattern? If A01 turns up three times in a song, the empty label spaces get **1/3**, **2/3** and **3/3**. My own labels take priority.
+If three rows use A01, Song Lab marks them **1/3**, **2/3** and **3/3**. Now I can see where else I’m about to change that bass note. If I’ve named a row myself, the name stays.
 
 I checked the scrolling in the emulator. The numbers stayed with the right rows. They’re worked out on the fly so there’s nothing extra to save.
 
 ## Song Morph
 
-I want the filter to open slowly as a row repeats. If I’ve locked it shut on one step, it should stay shut on that step every time.
+On that last row I can pick a track, set the start and end values for the filter and let it open over all four repeats. There’s one step where I’ve locked the filter shut. I still want that little hole in the bass line on the fourth pass. The lock wins.
 
 This one’s in my builder. We fixed an encoder problem and checked in the emulator that I could go back to the regular Song editor without accidentally changing the value under the cursor.
 
 ## Scenes
+
+Sometimes I want to change the sound of two tracks together and leave them that way until the next section.
 
 I can take the filter, volume, delay and reverb settings from two tracks and get four scenes to start with. I can edit those, move between them and have the song hold a scene until the next cue.
 
@@ -36,7 +44,13 @@ I tried BASS with the FM-1 over MIDI. The knobs for mode, range, variation and r
 
 ## Pattern Garden
 
-Garden starts with a track I already like. I can try variations on the groove, rhythm, notes or samples.
+By the time I get to Garden I’ve already got a part I like. The question is what could happen next. I can try changing the groove, rhythm, notes or samples.
+
+I went back to this a few weeks later because I was starting to forget where I’d put half my own mods.
+
+> I want to come across my mod when I’m already doing the thing it helps me with.
+
+For Song Morph that’s when I’m arranging the rows. For Scenes it’s while a pattern is playing. For Garden it’s when I’ve got that bass line going and I’m wondering what to do with it on the next pass.
 
 I originally gave both tools the same shortcut. In my combined firmware, pressing knob **H** opens Pattern LAB and **FUNC + H** opens Garden. I checked both shortcuts in the emulator.
 
@@ -54,9 +68,19 @@ I’d tried the earlier EuclMotion on my Digitakt. Even knowing my way around th
 
 ## Slice Instrument 01
 
-I wanted to play a chain of piano or guitar notes across the keyboard and see the waveform the whole time. Each zone starts on a new slice at its recorded pitch. Play higher and it transposes until you hit the next slice.
+Say I’ve got a recording of somebody playing C, E and G♯ on a piano, with a bit of space between the notes. I put a slice marker at the start of each one.
 
-We kept the Digitakt’s slice editor, markers, zoom and pan. An early version transposed each note twice. We fixed that and checked the pitch ratios in software. You still have to put the recordings in the right order yourself.
+I could play the whole keyboard using just the C. By the time I get to E I’m pitching that C up four semitones. I’ve got a perfectly good E sitting right next to it.
+
+In **ZONE** I can set the first slice, the root note and how many keys each slice covers. With four keys per zone, C through D♯ play the first slice. On E the next recording takes over at its original pitch.
+
+G♯ brings in the third. The zones are evenly spaced, so I have to put the recordings in the right order and match the spacing myself.
+
+> Don’t give me a blind slice editor.
+
+I want to zoom in on that E and see exactly where I put the marker. We kept the Digitakt’s own waveform, markers, zoom and pan. The mapping lasts for the session.
+
+An early version transposed each note twice. We fixed that and checked the pitch ratios in software. I still need to try it on the Digitakt.
 
 ---
 

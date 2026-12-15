@@ -9,24 +9,32 @@ It came back with a perfectly sensible way to use the Digitakt to move the filte
 > **Me**\
 > Think much bigger. DSP level if possible.
 
+## What would I actually send?
+
+Say I tap a glass and record it on the Digitakt. I want to play a bass line on the Syntakt and have it ring like that glass. Halfway through the song I want to switch to a kalimba. Same bass line, same attack.
+
+I already had a way of picking apart the ringing sound on the Digitakt for [Resonant Grafting](resonant-grafting.md). On the Syntakt I had **MATTER**, a synth with six resonances. What would happen if I let the recording pick those six?
+
+For each one we needed three things. How high is it relative to the root note? How loud is it? How long does it take to die away?
+
+That’s six bytes per resonance. All six fit in 36 bytes. Even with the root pitch, an ID for the recording and the rest of the packet, the whole thing came to **68 bytes**.
+
 ## One pattern, five samples
 
-I wanted to record a glass on the Digitakt and get MATTER, a synth on the Syntakt, to ring like that glass. Halfway through a song I wanted to switch to a kalimba without changing a single note.
-
-We tried five sounds on the computer.
+We ran the Digitakt analysis code and the Syntakt’s MATTER engine on the computer.
 
 **Glass → kalimba → metal → guitar chord → speech**
 
-Same notes, rhythm and attack each time. MATTER generated all the audio. We used the recordings to work out which frequencies should ring and how fast they should die away.
+MATTER played the same pattern five times. All the audio came from the synth. Switch Sample DNA off and the five runs match exactly.
 
-Each sound took **68 bytes**. With speech, that captured the resonances of a single instant. That’s enough to model the resonances at that moment, but it leaves out how they change as someone speaks.
+Speech is where it gets interesting. Those six resonances describe one instant. Try saying *ah* and slowly closing your mouth to *oo*. Which bit do you keep?
 
-With Sample DNA switched off, all five tests produced identical audio.
+I wanted to try taking a series of snapshots and moving between them as the note plays. That part is still on paper.
 
-## Where I left it
+## Two boxes and a MIDI cable
 
-We got as far as a Syntakt firmware build with a MIDI receiver. All the tests were offline.
+I want to save the song, turn both boxes off and come back tomorrow. When the kalimba part comes round, it should still be a kalimba. If I copy the project and change the sound in the copy, I want the original left alone.
 
-The Digitakt still needs to analyse the samples, send the results over MIDI and save them with the right project.
+We got as far as a Syntakt firmware build with a MIDI receiver. The five-sound comparison was offline. Getting the Digitakt to analyse and send the profiles, then recalling the right one with the right project on both machines, is still open.
 
 [Back to the lab](README.md) · [Resonant Grafting on Digitakt II](resonant-grafting.md)
