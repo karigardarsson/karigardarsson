@@ -2,7 +2,7 @@
 
 I'm from Iceland. I make music and mods for the Digitakt II and Syntakt.
 
-[Digitakt II](#digitakt-ii) · [Syntakt](#syntakt) · [LUMEN](lumen.md) · [Modular+](modular-plus.md) · [Instruments](#instruments) · [More projects](#more-projects) · [Experiments](experiments/README.md)
+[Digitakt II](#digitakt-ii) · [Syntakt](#syntakt) · [LUMEN](lumen.md) · [Modular+](modular-plus.md) · [Instruments](#instruments) · [Synths, effects and patches](https://github.com/karigardarsson/karigardarsson/blob/main/experiments/gear.md) · [More projects](#more-projects) · [Experiments](experiments/README.md)
 
 ## Digitakt II
 
