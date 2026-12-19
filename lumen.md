@@ -313,6 +313,43 @@ He admitted he'd seen the contents while closing them.
 
 ---
 
+## An unrelated discovery
+
+A few weeks later, I was trying to figure out why a patch on my Behringer 2600 was so quiet.
+
+Somewhere in the middle of troubleshooting, I noticed something.
+
+> **Me**<br>
+> Wait. WHAT? Are there LEDs in all the sliders?
+
+> **Codex**<br>
+> Yes. There's a dimmer on the back.
+
+> **Me**<br>
+> I'm terrible at reading manuals. And not a fucking word to Ljósakallinn.
+
+<a href="media/lumen-2600.jpg"><img src="media/lumen-2600.jpg" width="480" alt="The Behringer 2600, illuminated"></a>
+
+> **Codex**<br>
+> How long have you owned this thing with the lights turned off?
+
+> **Me**<br>
+> I'm not telling you.
+
+I'd spent weeks developing a programmable lighting system for my Elektron machines. The 2600 had been sitting next to me the entire time.
+
+> **Me**<br>
+> I suppose I've only recently started seeing it in a new light.
+
+I genuinely didn't mean to make that pun.
+
+Anyway.
+
+> **Me**<br>
+> How much are RGB sliders?
+
+---
+
 *Conversations translated from Icelandic and shortened for readability.*
 
 [Back to the profile](README.md) · [Syntakt QoL](syntakt-qol.md)
