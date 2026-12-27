@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Listen to Kári Garðarsson's published instrument recordings and sound-synthesis experiments. Resonant Grafting, GRLAB, DUM, Project DARWIN and WIRE RIOT."><title>Kári’s Lab — Listening Room</title><link rel="stylesheet" href="listening-room.css"><script src="listening-room.js" defer></script></head>
 <body><a class="skip" href="#recordings">Skip to recordings</a><div class="wrap"><div class="masthead"><a class="brand" href="https://github.com/karigardarsson">Kári’s Lab</a><a class="back" href="https://github.com/karigardarsson">Back to the projects ↗</a></div>
-<header><p class="eyebrow">24 recordings · 6 collections</p><h1>Listening Room</h1><p class="intro">Sounds from the instruments and the experiments. Play them here, then follow the links back to the work.</p><nav class="collection-nav" aria-label="Recordings"><a href="#rg-dum">RG + DUM</a><a href="#rg-organ-original">Resonant Grafting</a><a href="#grlab-organ-original">GRLAB</a><a href="#dum-bass">DUM</a><a href="#darwin">DARWIN · A1 → A4</a><a href="#wire-riot">WIRE RIOT</a></nav></header>
+<header><p class="eyebrow">24 recordings · 6 collections</p><h1>Listening Room</h1><p class="intro">Sounds from the instruments and the experiments. Play them here, then follow the links back to the work.</p><nav class="collection-nav" aria-label="Recordings"><a href="#rg-dum">RG + DUM</a><a href="#rg-organ-original">Resonant Grafting</a><a href="#grlab-organ-original">GRLAB</a><a href="#dum-bass">DUM</a><a href="#wire-riot">WIRE RIOT</a><a href="#darwin">DARWIN · A1 → A4</a></nav></header>
 <div class="playing-bar"><span class="dot" aria-hidden="true"></span><span id="now-playing" aria-live="polite">Nothing playing. Choose a recording.</span></div>
 <main id="recordings"><section class="collection" aria-labelledby="hardware-heading"><div class="section-heading"><h2 id="hardware-heading">On the Digitakt II</h2><span class="count">01 recording</span></div><p class="section-note">A performance recorded from the instrument. One shared demo for two machines.</p>
 <div class="hardware-recordings">
@@ -41,10 +41,10 @@
 <div class="track-top"><div class="track-heading"><p class="eyebrow">Digitakt II · Resonant Grafting</p><h3>RG — Bell Growl</h3></div><span class="tag hardware">RG recording</span></div>
 <p class="description">A separate Resonant Grafting recording, with the complete decay left in. The full 23.128 seconds.</p>
 <div class="transport" hidden><button class="play" type="button" aria-label="Play RG — Bell Growl" aria-pressed="false">Play</button><div class="timeline"><input class="seek" type="range" min="0" max="23.128004535147394" value="0" step="0.01" aria-label="Seek in RG — Bell Growl" disabled><div class="times"><span class="elapsed">0:00</span><span class="total">0:23</span></div></div></div>
-<audio controls preload="metadata" aria-label="RG — Bell Growl recording"><source src="experiments/media/rg-bell-growl.wav" type="audio/wav"><a href="experiments/media/rg-bell-growl.wav">Download RG — Bell Growl</a></audio>
+<audio controls preload="metadata" aria-label="RG — Bell Growl recording"><source src="experiments/media/rg-bell-growl-peak0-bda68cac4cff.wav" type="audio/wav"><a href="experiments/media/rg-bell-growl-peak0-bda68cac4cff.wav">Download RG — Bell Growl</a></audio>
 <p class="error" role="status" hidden></p>
-<p class="detail">23.128 seconds · WAV · Full recording, including the decay</p>
-<div class="track-links"><a href="https://github.com/karigardarsson/karigardarsson/blob/main/experiments/resonant-grafting.md">Resonant Grafting</a><a href="experiments/media/rg-bell-growl.wav" download>Download WAV</a><a class="permalink" href="#rg-bell-growl" aria-label="Direct link to RG — Bell Growl">Link to this player</a></div>
+<p class="detail">23.128 seconds · WAV · Full recording · Peak-normalized to 0 dBFS</p>
+<div class="track-links"><a href="https://github.com/karigardarsson/karigardarsson/blob/main/experiments/resonant-grafting.md">Resonant Grafting</a><a href="experiments/media/rg-bell-growl-peak0-bda68cac4cff.wav" download>Download WAV</a><a class="permalink" href="#rg-bell-growl" aria-label="Direct link to RG — Bell Growl">Link to this player</a></div>
 </article>
 <article class="track feature" id="rg-organ-ringing" data-title="Ringing">
 <div class="track-top"><div class="track-heading"><p class="eyebrow">Resonant Grafting · Organ comparison</p><h3>Ringing</h3></div><span class="tag hardware">RG recording</span></div>
@@ -146,6 +146,17 @@
 <p class="detail">10.751 seconds · WAV · Full recording, original level</p>
 <div class="track-links"><a href="https://github.com/karigardarsson/karigardarsson/blob/main/experiments/digitakt-sounds.md#dum">DUM</a><a href="experiments/media/dum-upper-register.wav" download>Download WAV</a><a class="permalink" href="#dum-upper-register" aria-label="Direct link to DUM — Upper register">Link to this player</a></div>
 </article></div></section>
+<section class="collection" aria-labelledby="emulator-heading"><div class="section-heading"><h2 id="emulator-heading">A tracker inside a sampler</h2><span class="count">01 recording</span></div><p class="section-note">Firmware playback captured in emulation. Physical WIRE RIOT playback remains to be verified.</p>
+<article class="track feature" id="wire-riot" data-title="WIRE RIOT">
+<div class="track-top"><div class="track-heading"><p class="eyebrow">Digitakt II · Amiga MOD</p><h3>WIRE RIOT</h3></div><span class="tag emulator">Firmware emulator</span></div>
+<p class="description">Four tracker channels, one Digitakt track and one trig. A retained DAC-buffer capture from the tested firmware in emulation. The composition lasts 6.4 seconds; this complete capture lasts 6.44 seconds.</p>
+<div class="transport" hidden><button class="play" type="button" aria-label="Play WIRE RIOT" aria-pressed="false">Play</button><div class="timeline"><input class="seek" type="range" min="0" max="6.44" value="0" step="0.01" aria-label="Seek in WIRE RIOT" disabled><div class="times"><span class="elapsed">0:00</span><span class="total">0:06</span></div></div></div>
+<audio controls preload="metadata" aria-label="WIRE RIOT recording"><source src="media/wire-riot-emulator.wav" type="audio/wav"><a href="media/wire-riot-emulator.wav">Download WIRE RIOT</a></audio>
+<p class="error" role="status" hidden></p>
+<p class="detail">6.44 seconds · WAV · Original published recording</p>
+<div class="track-links"><a href="https://github.com/karigardarsson/karigardarsson/blob/main/experiments/amiga-mod.md">Amiga MOD · the experiment</a><a href="media/wire-riot-emulator.wav" download>Download WAV</a><a class="permalink" href="#wire-riot" aria-label="Direct link to WIRE RIOT">Link to this player</a></div>
+</article>
+</section>
 <section class="collection" id="darwin" aria-labelledby="darwin-heading"><div class="section-heading"><h2 id="darwin-heading">Project DARWIN</h2><span class="count">09 recordings</span></div><p class="section-note">Follow the same branch through A1 → B1 → A2 → B2 → A3 → B3 → A4, then compare the two histories. These are offline DSP test recordings, including one retained failure. Start at a comfortable low listening level.</p><ol class="tracks" aria-label="DARWIN lineage, in order">
 <li><article class="track" id="darwin-a1-palimpsest" data-title="PALIMPSEST">
 <div class="track-top"><div class="track-heading"><p class="eyebrow">DARWIN · A1 · Generation 1</p><h3>PALIMPSEST</h3></div><span class="tag offline">Offline DSP</span></div>
@@ -228,14 +239,4 @@
 <p class="detail">2 seconds · FLAC · Original published recording</p>
 <div class="track-links"><a href="https://github.com/karigardarsson/karigardarsson/blob/main/experiments/darwin.md#keeping-the-failures">DARWIN · comparison &amp; failures</a><a href="media/darwin/09-a1-retained-failure.flac" download>Download FLAC</a><a class="permalink" href="#darwin-a1-failure" aria-label="Direct link to A1 · A retained failure">Link to this player</a></div>
 </article>
-</div></section><section class="collection" aria-labelledby="emulator-heading"><div class="section-heading"><h2 id="emulator-heading">A tracker inside a sampler</h2><span class="count">01 recording</span></div><p class="section-note">Firmware playback captured in emulation. Physical WIRE RIOT playback remains to be verified.</p>
-<article class="track feature" id="wire-riot" data-title="WIRE RIOT">
-<div class="track-top"><div class="track-heading"><p class="eyebrow">Digitakt II · Amiga MOD</p><h3>WIRE RIOT</h3></div><span class="tag emulator">Firmware emulator</span></div>
-<p class="description">Four tracker channels, one Digitakt track and one trig. A retained DAC-buffer capture from the tested firmware in emulation. The composition lasts 6.4 seconds; this complete capture lasts 6.44 seconds.</p>
-<div class="transport" hidden><button class="play" type="button" aria-label="Play WIRE RIOT" aria-pressed="false">Play</button><div class="timeline"><input class="seek" type="range" min="0" max="6.44" value="0" step="0.01" aria-label="Seek in WIRE RIOT" disabled><div class="times"><span class="elapsed">0:00</span><span class="total">0:06</span></div></div></div>
-<audio controls preload="metadata" aria-label="WIRE RIOT recording"><source src="media/wire-riot-emulator.wav" type="audio/wav"><a href="media/wire-riot-emulator.wav">Download WIRE RIOT</a></audio>
-<p class="error" role="status" hidden></p>
-<p class="detail">6.44 seconds · WAV · Original published recording</p>
-<div class="track-links"><a href="https://github.com/karigardarsson/karigardarsson/blob/main/experiments/amiga-mod.md">Amiga MOD · the experiment</a><a href="media/wire-riot-emulator.wav" download>Download WAV</a><a class="permalink" href="#wire-riot" aria-label="Direct link to WIRE RIOT">Link to this player</a></div>
-</article>
-</section></main><footer><p>Recordings and experiments by Kári Garðarsson. Hardware recordings, offline DSP tests and firmware-emulator captures are labelled separately. Original audio files are unchanged; nothing plays automatically.</p><p>Each project retains its own credits, dependencies and licences.</p><a href="https://github.com/karigardarsson">GitHub profile</a><a href="https://github.com/karigardarsson/karigardarsson">Source & project notes</a></footer></div></body></html>
+</div></section></main><footer><p>Recordings and experiments by Kári Garðarsson. Hardware recordings, offline DSP tests and firmware-emulator captures are labelled separately. Peak-normalized audio is labelled; nothing plays automatically.</p><p>Each project retains its own credits, dependencies and licences.</p><a href="https://github.com/karigardarsson">GitHub profile</a><a href="https://github.com/karigardarsson/karigardarsson">Source & project notes</a></footer></div></body></html>
