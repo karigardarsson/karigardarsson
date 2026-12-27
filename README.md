@@ -647,7 +647,15 @@ My interest in instrument design extends beyond firmware development. I build st
 
 I built an offline space for exploring rhythmic and melodic ideas while keeping every creative decision with the musician. Six tracks, 16–128-step phrases and independent song sections can be inspected and recreated manually on hardware.
 
-<a href="musical-starting-surface.md"><img src="media/mss-current-idea.png" width="220" alt="Musical Starting Surface six-track Current Idea workspace"></a> <a href="musical-starting-surface.md"><img src="media/mss-song-sketch.png" width="220" alt="Song Sketch section workspace and manual transfer guidance"></a>
+<table>
+<tr>
+<td><a href="media/mss-current-idea-in-use.jpg"><img src="media/mss-current-idea-in-use.jpg" width="220" alt="Current Idea with kick, snare, hat and bass ideas"></a></td>
+<td><a href="media/mss-kick-pattern.jpg"><img src="media/mss-kick-pattern.jpg" width="220" alt="Kick Pattern preview with hits and accents across 16 steps"></a></td>
+<td><a href="media/mss-related-versions.jpg"><img src="media/mss-related-versions.jpg" width="220" alt="Related Versions with an alternate kick pattern for comparison"></a></td>
+</tr>
+</table>
+
+<a href="musical-starting-surface.md"><img src="media/mss-song-sketch.png" width="220" alt="Song Sketch section workspace and manual transfer guidance"></a>
 
 *Android development captures. This showcase does not distribute the commercial application or its pattern library.*
 

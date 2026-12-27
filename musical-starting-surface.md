@@ -7,7 +7,15 @@ The project grew out of my work on a [Teensy-based MIDI controller](https://gith
 
 One of my earliest design requirements was that the musician should remain responsible for every creative decision.
 
-<a href="media/mss-current-idea.png"><img src="media/mss-current-idea.png" width="300" alt="Musical Starting Surface Current Idea with six empty lanes and Build and Free modes"></a> <a href="media/mss-start-phrase.png"><img src="media/mss-start-phrase.png" width="300" alt="Start a Phrase: choose which lanes to retain and a length of 16, 32, 64 or 128 steps"></a>
+<table>
+<tr>
+<td><a href="media/mss-current-idea-in-use.jpg"><img src="media/mss-current-idea-in-use.jpg" width="220" alt="Current Idea with kick, snare, hat and bass ideas"></a></td>
+<td><a href="media/mss-kick-pattern.jpg"><img src="media/mss-kick-pattern.jpg" width="220" alt="Kick Pattern preview with hits and accents across 16 steps"></a></td>
+<td><a href="media/mss-related-versions.jpg"><img src="media/mss-related-versions.jpg" width="220" alt="Related Versions with an alternate kick pattern for comparison"></a></td>
+</tr>
+</table>
+
+<a href="media/mss-start-phrase.png"><img src="media/mss-start-phrase.png" width="300" alt="Start a Phrase: choose which lanes to retain and a length of 16, 32, 64 or 128 steps"></a>
 
 *Existing Android development captures. Current Idea separates the six parts; starting a phrase makes the choice of lanes and length explicit.*
 
