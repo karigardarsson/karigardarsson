@@ -10,7 +10,7 @@ I also build the tools I need along the way.
 
 ![My studio with SLÁTRARINN, Syntakt, Digitakt II, a semi-modular synthesizer and other instruments](media/kari-studio.jpg)
 
-[LUMEN](#lumen) · [Instruments](#instruments) · [Firmware](#firmware) · [Modwerk](#modwerk) · [Research](#research) · [Software & Hardware](#software) · [Experiments](#experiments)
+[LUMEN](#lumen) · [MOLI](#moli) · [Instruments](#instruments) · [Firmware](#firmware) · [Modwerk](#modwerk) · [Research](#research) · [Software & Hardware](#software) · [Experiments](#experiments)
 
 ## Connections between the projects
 
@@ -71,6 +71,27 @@ Compatible themes can be embedded directly into the firmware and run independent
 *STRING model simulation, rather than a recording of the physical LEDs.*
 
 </details>
+
+## MOLI
+*A synthesizer for my nephew · Custom M-VAVE FM-1 firmware*
+
+This was, without a doubt, the hardest design project I've ever taken on.
+
+I was making a synthesizer for my nephew.
+
+<table>
+<tr>
+<td><a href="media/moli/lfo-alien.png"><img src="media/moli/lfo-alien.png" width="220" alt="MOLI LFO World with a green alien and Rate, Depth, Wave and destination controls"></a></td>
+<td><a href="media/moli/beep-buddy.png"><img src="media/moli/beep-buddy.png" width="220" alt="MOLI Beep Buddy robot with Colour, Shape, Motion and Magic controls"></a></td>
+<td><a href="media/moli/explorer.png"><img src="media/moli/explorer.png" width="220" alt="MOLI Explorer showing attack, decay, sustain and release controls"></a></td>
+</tr>
+</table>
+
+*Software-rendered MOLI screens.*
+
+Twelve worlds and 228 factory sounds sit behind four immediate controls: **Colour, Shape, Motion and Magic**.
+
+[Read MOLI — A synthesizer for my nephew](moli.md)
 
 ## Instruments
 
@@ -663,23 +684,6 @@ I built an offline space for exploring rhythmic and melodic ideas while keeping 
 *Android development captures. This showcase does not distribute the commercial application or its pattern library.*
 
 [Explore Musical Starting Surface](musical-starting-surface.md)
-
-### MOLI
-*Custom M-VAVE FM-1 instrument*
-
-I designed MOLI as a Christmas present for my nephew.
-
-<a href="moli.md"><img src="media/moli-worlds.png" width="600" alt="MOLI home, Explorer and modulation screens with reactive creatures"></a>
-
-*Software-rendered development screens.*
-
-I wanted to give him an instrument he could explore independently, make musical decisions on and gradually grow into.
-
-One of my earliest design requirements was to make the instrument easy for him to approach without limiting what he could do with it.
-
-Twelve worlds and 228 factory sounds sit behind four immediate controls: **Colour, Shape, Motion and Magic**.
-
-[Explore MOLI](moli.md)
 
 ### STJÓRINN
 *Custom SMK-37 PRO MIDI controller*
