@@ -7,27 +7,27 @@ I decided to find out.
 
 ## Listen to the evolution
 
-**[Start with A1 — PALIMPSEST](https://raw.githubusercontent.com/karigardarsson/karigardarsson/main/media/darwin/01-a1-palimpsest.flac)** · **[Jump to the A4 memory comparison](https://raw.githubusercontent.com/karigardarsson/karigardarsson/main/media/darwin/08-a4-history-pair.flac)**
+**[Start with A1 — PALIMPSEST](https://karigardarsson.github.io/karigardarsson/#darwin-a1-palimpsest)** · **[Jump to the A4 memory comparison](https://karigardarsson.github.io/karigardarsson/#darwin-a4-history)**
 
 The seven short recordings below follow **A1 → B1 → A2 → B2 → A3 → B3 → A4**, through the memory branch. Each is an existing offline DSP test recording. The web copies are lossless FLAC, with the original mono 48 kHz / 24-bit samples unchanged. No new synthesis was rendered.
 
 Start at a low listening level: these are experimental signals, including noisy and unstable sounds. Playback is manual; nothing autoplays.
 
-| Step | Open audio | Duration | Listen for | Location in that generation's original listening reel |
+| Step | Browser player | Duration | Listen for | Location in that generation's original listening reel |
 |---|---|---:|---|---|
-| A1 | [▶ PALIMPSEST](https://raw.githubusercontent.com/karigardarsson/karigardarsson/main/media/darwin/01-a1-palimpsest.flac) · [file / download](../media/darwin/01-a1-palimpsest.flac) | 11.97 s | The original self-rewriting granular memory, before it becomes part of an oscillator network. | 1:51.15–2:03.12 |
-| B1 | [▶ MNEMONIC](https://raw.githubusercontent.com/karigardarsson/karigardarsson/main/media/darwin/02-b1-mnemonic.flac) · [file / download](../media/darwin/02-b1-mnemonic.flac) | 7.36 s | The audible pickup is now the oscillator network. Memory drives it; oscillator phase writes back into memory. | 0:15.72–0:23.08 |
-| A2 | [▶ ICONOCLAST](https://raw.githubusercontent.com/karigardarsson/karigardarsson/main/media/darwin/03-a2-iconoclast.flac) · [file / download](../media/darwin/03-a2-iconoclast.flac) | 7.90 s | Phase disagreement removes excitation rules; recorded transients restore them. | 0:17.75–0:25.65 |
-| B2 | [▶ RESURRECTION](https://raw.githubusercontent.com/karigardarsson/karigardarsson/main/media/darwin/04-b2-resurrection.flac) · [file / download](../media/darwin/04-b2-resurrection.flac) | 5.35 s | A decaying main voice can return when recorded input replenishes its internal structure. | 0:15.70–0:21.05 |
-| A3 | [▶ AFTERIMAGE](https://raw.githubusercontent.com/karigardarsson/karigardarsson/main/media/darwin/05-a3-afterimage.flac) · [file / download](../media/darwin/05-a3-afterimage.flac) | 5.35 s | A hidden witness retains phase history while the main voice becomes quiet. Only the main voice is in this clip. | 0:28.70–0:34.05 |
-| B3 | [▶ RELAY](https://raw.githubusercontent.com/karigardarsson/karigardarsson/main/media/darwin/06-b3-relay.flac) · [file / download](../media/darwin/06-b3-relay.flac) | 5.35 s | History can move between hidden hosts. Their diagnostic pickups are not mixed into this main-voice recording. | 0:15.70–0:21.05 |
-| A4 | [▶ PHASEARCHIVE](https://raw.githubusercontent.com/karigardarsson/karigardarsson/main/media/darwin/07-a4-phasearchive.flac) · [file / download](../media/darwin/07-a4-phasearchive.flac) | 5.35 s | Competing latent phase records influence how the main voice returns. Use the controlled pair below to isolate the history change. | 0:28.70–0:34.05 |
+| A1 | [▶ PALIMPSEST](https://karigardarsson.github.io/karigardarsson/#darwin-a1-palimpsest) · [file / download](../media/darwin/01-a1-palimpsest.flac) | 11.97 s | The original self-rewriting granular memory, before it becomes part of an oscillator network. | 1:51.15–2:03.12 |
+| B1 | [▶ MNEMONIC](https://karigardarsson.github.io/karigardarsson/#darwin-b1-mnemonic) · [file / download](../media/darwin/02-b1-mnemonic.flac) | 7.36 s | The audible pickup is now the oscillator network. Memory drives it; oscillator phase writes back into memory. | 0:15.72–0:23.08 |
+| A2 | [▶ ICONOCLAST](https://karigardarsson.github.io/karigardarsson/#darwin-a2-iconoclast) · [file / download](../media/darwin/03-a2-iconoclast.flac) | 7.90 s | Phase disagreement removes excitation rules; recorded transients restore them. | 0:17.75–0:25.65 |
+| B2 | [▶ RESURRECTION](https://karigardarsson.github.io/karigardarsson/#darwin-b2-resurrection) · [file / download](../media/darwin/04-b2-resurrection.flac) | 5.35 s | A decaying main voice can return when recorded input replenishes its internal structure. | 0:15.70–0:21.05 |
+| A3 | [▶ AFTERIMAGE](https://karigardarsson.github.io/karigardarsson/#darwin-a3-afterimage) · [file / download](../media/darwin/05-a3-afterimage.flac) | 5.35 s | A hidden witness retains phase history while the main voice becomes quiet. Only the main voice is in this clip. | 0:28.70–0:34.05 |
+| B3 | [▶ RELAY](https://karigardarsson.github.io/karigardarsson/#darwin-b3-relay) · [file / download](../media/darwin/06-b3-relay.flac) | 5.35 s | History can move between hidden hosts. Their diagnostic pickups are not mixed into this main-voice recording. | 0:15.70–0:21.05 |
+| A4 | [▶ PHASEARCHIVE](https://karigardarsson.github.io/karigardarsson/#darwin-a4-phasearchive) · [file / download](../media/darwin/07-a4-phasearchive.flac) | 5.35 s | Competing latent phase records influence how the main voice returns. Use the controlled pair below to isolate the history change. | 0:28.70–0:34.05 |
 
-**Open audio** points directly to the media file. If GitHub shows a file or download view instead of a player, use that direct link or save the file and open it in a FLAC-capable player.
+Listening links open the matching browser player in the [Listening Room](https://karigardarsson.github.io/karigardarsson/#darwin). Original FLAC files remain available through the separate download links.
 
 ### Hear the controlled history comparison
 
-**[▶ A4 — same input, different surviving history](https://raw.githubusercontent.com/karigardarsson/karigardarsson/main/media/darwin/08-a4-history-pair.flac)** · [file / download](../media/darwin/08-a4-history-pair.flac)
+**[▶ A4 — same input, different surviving history](https://karigardarsson.github.io/karigardarsson/#darwin-a4-history)** · [file / download](../media/darwin/08-a4-history-pair.flac)
 
 | File time | What is playing |
 |---|---|
@@ -121,7 +121,7 @@ Some engines lost their ability to follow pitch. Others gradually exhausted thei
 
 I kept those too.
 
-[▶ A retained A1 failed experiment — 2 seconds](https://raw.githubusercontent.com/karigardarsson/karigardarsson/main/media/darwin/09-a1-retained-failure.flac) · [file / download](../media/darwin/09-a1-retained-failure.flac)
+[▶ A retained A1 failed experiment — 2 seconds](https://karigardarsson.github.io/karigardarsson/#darwin-a1-failure) · [file / download](../media/darwin/09-a1-retained-failure.flac)
 
 Every generation included reproducible audio, source code, configuration, random seeds, validation results and a record of its ancestry.
 

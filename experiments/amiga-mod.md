@@ -7,7 +7,7 @@ So I put another one on track 8.
 
 <a href="../media/wire-riot-comparison.png"><img src="../media/wire-riot-comparison.png" width="1100" alt="Actual WIRE RIOT four-channel 64-row tracker data on the left; verified A01 track 8 on the right with only one red trig at step 1"></a>
 
-**[▶ Listen — WIRE RIOT, emulator capture](https://raw.githubusercontent.com/karigardarsson/karigardarsson/main/media/wire-riot-emulator.wav)** · [audio file / download](../media/wire-riot-emulator.wav) · [full-size comparison](../media/wire-riot-comparison.png)
+**[▶ Play WIRE RIOT — emulator capture, Listening Room](https://karigardarsson.github.io/karigardarsson/#wire-riot)** · [audio file / download](../media/wire-riot-emulator.wav) · [full-size comparison](../media/wire-riot-comparison.png)
 
 *Data visualization of the original MOD and the verified A01 Project, not a device screenshot. The 6.4-second song is in the unchanged 6.44-second DAC listening file, including its short captured tail. This is the emulator capture, not the reference renderer.*
 

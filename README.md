@@ -10,6 +10,8 @@ I also build the tools I need along the way.
 
 ![My studio with SLÁTRARINN, Syntakt, Digitakt II, a semi-modular synthesizer and other instruments](media/kari-studio.jpg)
 
+**[Listening Room — play the recordings](https://karigardarsson.github.io/karigardarsson/)**
+
 [LUMEN](#lumen) · [MOLI](#moli) · [Instruments](#instruments) · [Firmware](#firmware) · [Modwerk](#modwerk) · [Research](#research) · [Software & Hardware](#software) · [Experiments](#experiments)
 
 ## Connections between the projects
@@ -578,7 +580,7 @@ I decided to find out.
 
 Two independent development agents — **The Mutator** and **The Parasite** — inherited each other's actual engines, recordings and experimental history. The result spans four generations of new synthesis mechanisms, including instruments whose internal phase history changes how a quiet voice returns.
 
-**[Read and listen through A1 → B1 → A2 → B2 → A3 → B3 → A4](experiments/darwin.md)** · [Start with PALIMPSEST](https://raw.githubusercontent.com/karigardarsson/karigardarsson/main/media/darwin/01-a1-palimpsest.flac)
+**[Read and listen through A1 → B1 → A2 → B2 → A3 → B3 → A4](experiments/darwin.md)** · [Start with PALIMPSEST](https://karigardarsson.github.io/karigardarsson/#darwin-a1-palimpsest)
 
 <details>
 <summary>Firmware architecture and DSP research</summary>
@@ -770,7 +772,7 @@ So I put another one on track 8.
 
 <a href="experiments/amiga-mod.md"><img src="media/wire-riot-comparison.png" width="900" alt="WIRE RIOT's actual four-channel tracker pattern beside A01 track 8 with a single trig at step 1"></a>
 
-**[▶ WIRE RIOT — emulator audio](https://raw.githubusercontent.com/karigardarsson/karigardarsson/main/media/wire-riot-emulator.wav)** · [A tracker inside a sampler](experiments/amiga-mod.md)
+**[▶ WIRE RIOT — emulator audio](https://karigardarsson.github.io/karigardarsson/#wire-riot)** · [A tracker inside a sampler](experiments/amiga-mod.md)
 
 *Data visualization, not a device screenshot. The audio is the retained DAC capture; physical WIRE RIOT playback remains unverified.*
 

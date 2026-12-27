@@ -3,7 +3,7 @@
 ## DUM
 Steady bass with independently fading harmonics. BITE controls their attack and LIFE their duration. Physical listening is recorded.
 
-**[▶ Listen — DUM with RG](https://raw.githubusercontent.com/karigardarsson/karigardarsson/main/experiments/media/rg-dum.mp3)**
+**[▶ Play DUM with RG — Listening Room](https://karigardarsson.github.io/karigardarsson/#rg-dum)**
 
 DUM is playing the bass here. The slow, throaty growl is RG.
 
