@@ -3,6 +3,12 @@
 ## DUM
 Steady bass with independently fading harmonics. BITE controls their attack and LIFE their duration. Physical listening is recorded.
 
+**[▶ Listen — DUM with RG](https://raw.githubusercontent.com/karigardarsson/karigardarsson/main/experiments/media/rg-dum.mp3)**
+
+DUM is playing the bass here. The slow, throaty growl is RG.
+
+*48.3 seconds from my own track, recorded directly over USB from the Digitakt II. The same recording appears in both the [RG](resonant-grafting.md) and [DUM](digitakt-sounds.md#dum) showcases.*
+
 ## Tine Keys
 An electric-piano experiment combining a metallic attack and warm body. Physical control operation was observed; the initial result was predominantly bell-like.
 

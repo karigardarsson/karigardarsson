@@ -6,6 +6,12 @@ Resonant Grafting uses **BODY** to derive up to twelve resonances and **EXCITE**
 
 <a href="media/rg-metal-grit.png"><img src="media/rg-metal-grit.png" width="304" alt="METAL GRIT on EXCITE. A vertical line marks the position in the waveform."></a> &nbsp; <a href="media/rg-metal-grit-func.png"><img src="media/rg-metal-grit-func.png" width="304" alt="The same METAL GRIT waveform with the FUNC controls visible and TIME at 0.50x."></a>
 
+**[▶ Listen — RG with DUM](https://raw.githubusercontent.com/karigardarsson/karigardarsson/main/experiments/media/rg-dum.mp3)**
+
+That slow, throaty growl is RG. DUM is playing the bass.
+
+*48.3 seconds from my own track, recorded directly over USB from the Digitakt II. The same recording appears in both the [RG](resonant-grafting.md) and [DUM](digitakt-sounds.md#dum) showcases.*
+
 ## BODY analysis
 
 FFT analysis of several short BODY sections selects peaks above the surrounding noise, separated by at least 25 Hz. Unused modes remain silent when fewer than twelve suitable peaks are found.
