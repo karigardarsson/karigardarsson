@@ -8,6 +8,8 @@ A considerable part of my work involves reverse engineering the Elektron Digitak
 
 I also build the tools I need along the way.
 
+![My studio with SLÁTRARINN, Syntakt, Digitakt II, a semi-modular synthesizer and other instruments](media/kari-studio.jpg)
+
 [LUMEN](#lumen) · [Instruments](#instruments) · [Firmware](#firmware) · [Modwerk](#modwerk) · [Research](#research) · [Software & Hardware](#software) · [Experiments](#experiments)
 
 ## Connections between the projects
