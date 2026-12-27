@@ -10,16 +10,22 @@ I also build the tools I need along the way.
 
 [LUMEN](#lumen) · [Instruments](#instruments) · [Firmware](#firmware) · [Modwerk](#modwerk) · [Research](#research) · [Software & Hardware](#software) · [Experiments](#experiments)
 
+## Connections between the projects
+
+[LUMEN](lumen.md) connects instrument lighting with layers, physical models and programmable visual feedback.
+
+Other projects followed different questions. [Musical Starting Surface](musical-starting-surface.md) grew from the MIDI controller into a way to explore ideas and enter the results manually on a sequencer. Its approach to learning through experimentation also informed [Discovery Lab](2600-lab.md). [MOLI](moli.md) and [GRLAB](experiments/grlab.md) share that interest in giving the player meaningful control, without sharing one implementation.
+
+[STJÓRINN](stjorinn.md) connects instruments directly: **keyboard → SLÁTRARINN → recording on Digitakt II → playback from SLÁTRARINN**. That USB workflow has been played and tested on the hardware.
+
 ## LUMEN
 *Programmable lighting system · Digitakt II & Syntakt*
 
-I developed LUMEN to give musicians control over the visual behaviour of their instruments.
+I originally wanted to change the colour of a button.
 
-What started as an investigation into Elektron's LED colour palette developed into a programmable lighting engine, a Windows-based design environment and native firmware integration for both machines.
+I now have a programmable lighting engine with wave propagation, interference, physical modelling and MIDI modulation.
 
-Individual lights can respond to musical events, interact with neighbouring lights and participate in layered animations. A physical model of a vibrating string can drive both a row of LEDs and a MIDI parameter.
-
-I designed the interface around a simple requirement. Changing the colour of a button should take two clicks, regardless of how complex the underlying system becomes.
+Changing the colour of a button still takes two clicks.
 
 <details>
 <summary>Lighting engine, LUMEN Studio and firmware integration</summary>
@@ -84,9 +90,9 @@ I spent a considerable amount of time with a very short piano loop.
 | *Rhythmic · Discontinuous · Textural* | *Continuous · Diffuse · Atmospheric* |
 | Longer grains, distinct boundaries and irregular movement. Particularly interesting for melodic material, rhythmic reconstruction and lo-fi textures. | Smoother transitions, overlapping grains and sustained textures. Designed for evolving pads, drones and harmonic soundscapes. |
 
-CLOUD was originally developed to improve the smoothness of FLUX. During testing, I found myself missing some of the behaviour I had spent considerable time trying to eliminate.
+I spent a lot of time trying to make FLUX behave itself. When I finally succeeded, I realised I'd removed some of the things I liked about it.
 
-I decided to keep both engines.
+So now there are two engines.
 
 #### Smart Position
 
@@ -156,7 +162,9 @@ BODY analysis picks up to twelve spectral peaks and estimates their individual d
 
 **In active development**
 
-After spending a considerable amount of time developing instruments within the hardware constraints of the Digitakt II and Syntakt, I wanted to explore some of the ideas I'd had to leave behind.
+At some point I got tired of counting bytes.
+
+I had a growing collection of synthesis ideas that wouldn't fit inside the Digitakt II or Syntakt. So I decided to build my own instrument.
 
 SLÁTRARINN is an electronic instrument I'm developing around a Raspberry Pi, a touchscreen and external MIDI controllers.
 
@@ -196,9 +204,9 @@ Development is ongoing, particularly around interaction between sound engines, m
 ## Firmware Development
 *Elektron Digitakt II & Syntakt*
 
-Much of my firmware development involves extending the capabilities of existing instruments while preserving the way musicians interact with them.
+If I add a synthesis engine to an Elektron instrument, I expect it to behave like it belongs there. That includes parameter locks, sequencing, navigation and the way the encoders feel.
 
-I spend a considerable amount of time working with the original interface, controls and sequencing environment. Integrating a new synthesis engine into an existing instrument is as much an interaction design problem as it is a DSP problem.
+Getting it to make sound is only part of the job.
 
 ### Digitakt II
 
@@ -316,7 +324,9 @@ The original public download is for **OS 1.41**. The separately documented perso
 ### Quality of Life
 *Digitakt II & Syntakt · Individually selectable workflow modifications*
 
-I developed two configurable firmware packages to address things I repeatedly encountered while making music.
+Some of these modifications exist because something annoyed me enough to spend several days figuring out how to change it.
+
+In hindsight, some of them would have been considerably easier to live with.
 
 The Digitakt II package offers **18 individually selectable options**. The Syntakt build documented here has **16 switches**, alongside separate colour controls.
 
@@ -486,6 +496,50 @@ Research findings are carried forward across projects, including experiments tha
 
 My interest in instrument design extends beyond firmware development. I build standalone hardware, interactive software and tools that explore different ways of creating and interacting with sound.
 
+### Musical Starting Surface
+*Android · Composition tools · In development*
+
+I built an offline space for exploring rhythmic and melodic ideas while keeping every creative decision with the musician. Six tracks, 16–128-step phrases and independent song sections can be inspected and recreated manually on hardware.
+
+<a href="musical-starting-surface.md"><img src="media/mss-current-idea.png" width="220" alt="Musical Starting Surface six-track Current Idea workspace"></a> <a href="musical-starting-surface.md"><img src="media/mss-song-sketch.png" width="220" alt="Song Sketch section workspace and manual transfer guidance"></a>
+
+*Android development captures. This showcase does not distribute the commercial application or its pattern library.*
+
+[Explore Musical Starting Surface](musical-starting-surface.md)
+
+### MOLI
+*Custom M-VAVE FM-1 instrument*
+
+I designed MOLI as a Christmas present for my nephew.
+
+I wanted to give him an instrument he could explore independently, make musical decisions on and gradually grow into.
+
+One of my earliest design requirements was to make the instrument easy for him to approach without limiting what he could do with it.
+
+Twelve worlds and 228 factory sounds sit behind four immediate controls: **Colour, Shape, Motion and Magic**.
+
+<a href="moli.md"><img src="media/moli-worlds.png" width="600" alt="MOLI home, Explorer and modulation screens with reactive creatures"></a>
+
+*Software-rendered development screens.*
+
+[Explore MOLI](moli.md)
+
+### STJÓRINN
+*Custom SMK-37 PRO MIDI controller*
+
+A keyboard controller built around selecting an instrument, recording a performance into Digitakt II and returning to the Elektron sequencing workflow. The **STJÓRINN → SLÁTRARINN → Digitakt II → SLÁTRARINN** USB route has hardware evidence for recording, playback, velocity, note length and Project reload.
+
+```mermaid
+flowchart LR
+  K[STJÓRINN] --> B[SLÁTRARINN bridge]
+  B --> D[Digitakt II recording]
+  D --> S[SLÁTRARINN playback]
+```
+
+[See the tested route, controls and foundations](stjorinn.md)
+
+
+
 ### Lunar Apparatus
 *Daisy Seed · Touchscreen · Embedded DSP*
 
@@ -525,6 +579,14 @@ The application guides users through experiments on a physical Behringer 2600, s
 Available in English and Icelandic.
 
 [English](https://karigardarsson.github.io/discovery-2600/?discovery) · [Íslenska](https://karigardarsson.github.io/discovery-2600/?discovery&lang=is)
+
+Discovery Lab belongs to a wider [2600 research and tools project](2600-lab.md): Patch Compiler, inverse audio-to-patch experiments, forty modulation exercises and a Daisy-based Generative Brain. Physical Copper Tongue measurements informed the Lab's gain guidance.
+
+<a href="2600-lab.md"><img src="media/lumen-2600.jpg" width="480" alt="My Behringer 2600 instrument panel"></a> <a href="2600-lab.md"><img src="media/2600-brain-sim.png" width="320" alt="Generative Brain CV screen labelled SIM ONLY"></a>
+
+*Instrument photograph and a separate software simulation. Physical CV integration remains unverified.*
+
+[Explore the 2600 project](2600-lab.md)
 
 ### +Drive Browser
 *Windows · Device communication*
