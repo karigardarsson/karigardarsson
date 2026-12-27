@@ -6,6 +6,18 @@ A browser prototype couples a fresh string for each note to a persistent body wi
 
 **Syntakt port:** physical testing produced crackling, sometimes persisting after selecting SY TONE. The computer checks did not reproduce that behaviour. The browser prototype and unresolved firmware port remain distinct.
 
+## The controlled comparison
+
+Both runs used 48 kHz, **20 ms** travel each way and notes lasting a quarter of a second. They resumed the same saved state just before the second keypress, with equal G velocity and random seed. Only the **string output** was compared.
+
+| Connection | Did the final G change between C–C–G and C–E–G? |
+|---|---|
+| String → body only | No |
+| Body → string only | No |
+| Both directions | Yes, from the first sample |
+
+Repeating C–C–G from the same state reproduced all **12,000 samples** of G. The body came from COUNTERCLAIM and the fresh-string model from TWINSHUTTLE; these are recorded browser-engine results, separate from the unresolved Syntakt port.
+
 [Future Echo](future-echo.md) · [Iterative synthesis research](darwin.md) · [Projects](README.md) · [Profile](../README.md)
 
 <a id="the-computer-trumpet"></a>

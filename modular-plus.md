@@ -32,9 +32,9 @@ Both screenshots show selections in my personal builders. I still need to play a
 
 On the Digitakt I originally opened both Pattern LAB and Pattern Garden by pressing knob H. Now H opens LAB and FUNC + H opens Garden.
 
-On the Syntakt, working out who got that button turned into a conversation about a rusty Syntakt in 2047.
+The Syntakt also needs explicit shortcut ownership when separately developed modules are combined.
 
-[Modular+ and the H button · the conversation](experiments/mr-modular.md)
+[Shortcut ownership and integration](experiments/mr-modular.md)
 
 ---
 

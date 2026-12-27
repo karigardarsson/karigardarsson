@@ -15,6 +15,28 @@ Technical results from eight bounded experiments on 15 November 2026.
 
 Packing clearance, emulator results and musical hardware behaviour are separate evidence. The failed Song Mutations candidate is not a finished release.
 
+## Why the DSP checks changed
+
+REANIMATOR had passed computer checks but froze the physical Digitakt II. Investigation found that restoring two processor registers in the wrong order could make the next voice write audio to address zero. The emulator had missed a side effect of one write.
+
+<details>
+<summary>CAPITOL55: exact-build qualification and missing evidence</summary>
+
+For the recorded **Digitakt II OS 1.17** setup, the check binds a test report to its source snapshot and exact firmware file. It checks all **80 track/phase combinations** in the recorded matrix, then requires evidence for:
+
+1. Normal sample playback and sample preview.
+2. Memory and shared controls when switching machines.
+3. The different processor-execution paths used by the emulator.
+4. Main/audio-processor communication during browsing, loading and stopping.
+5. Project and Sound recall after a real power cycle.
+6. Audio, timing and browser behaviour on the physical instrument.
+
+Missing, stale or wrong-build evidence returns **BLOCKED**. In the recorded Reed Organ example, file checks and an emulator trace through to the converter passed, but physical-device evidence was still missing. It remained an experiment rather than an approved integration.
+
+These are historical results for those exact candidates, not new test runs.
+
+</details>
+
 [Projects](README.md) · [Profile](../README.md)
 
 <a id="operation-capitol-55"></a>

@@ -26,7 +26,7 @@ Since the browser could already read a sample back, I added **Sækja WAV** (down
 
 I sent a percussion hit called **Bang 122** to the Digitakt, saved it back to the PC and sent it over again under a new name. The audio matched. Finding it in the list took a bit longer.
 
-[The story behind the test · Bang goes to France](experiments/bang.md)
+[Transfer and readback validation](experiments/bang.md)
 
 ---
 

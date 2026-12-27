@@ -10,6 +10,12 @@ The editors expose individual buttons and indicators, note and empty-step colour
 
 Motion options include breath, glow, travelling waves and afterglow. Live editing, A/B comparisons and saved themes support theme development.
 
+### Visual editing and light groups
+
+Select a light on the instrument representation to edit its colour and brightness. Custom groups can have separate motion, speed and layering. The Syntakt editor shown below is in Icelandic; **Lög** means layers.
+
+The interface requirement is to keep a simple colour change direct, even when the engine supports more involved combinations.
+
 ## CREATE and experimental models
 
 Workbench 0.1 includes a graph editor, shared fields, modulation routing, memory, interference, independent colour paths and editable movement. Path, Coupling and Routing expose different parts of the model. CREATE supports selecting lights directly and inspecting what affects them.
@@ -18,9 +24,20 @@ The STRING model uses sixteen coupled nodes. Note events can pluck the model, wh
 
 CREATE and some experimental physics run on Windows. On-device effects require compatible firmware; feature availability varies by editor and receiver.
 
+<details>
+<summary>What the physical model contributes</summary>
+
+STRING uses **sixteen coupled nodes**. A musical event can pluck the model at a chosen point; wave propagation and damping evolve its state. Waves can reinforce or cancel one another. The same evolving state can control light levels and a MIDI filter parameter.
+
+The Workbench/CREATE tools expose shared fields, coupling, independent colour paths, memory and modulation instead of requiring every interaction to be a separate fixed effect.
+
+The STRING and combined-motion GIFs below are **simulations driven by simulated events**. They demonstrate the model and editor, not a measurement of on-device LEDs.
+
+</details>
+
 ## Pattern feedback
 
-Editing and playback pages can have distinct colours. Notes, empty steps and parameter locks have separate visual roles. **Edit spark** uses its own trigger for adding or removing a note, rather than flashing every time that note plays.
+In the pattern preview, page **2** is being edited in red while page **3** plays in green. Dots mark notes and **P** marks a note with a parameter lock. Editing and playback pages can have distinct colours. Notes, empty steps and parameter locks have separate visual roles. **Edit spark** uses its own trigger for adding or removing a note, rather than flashing every time that note plays.
 
 ## My current startup themes
 

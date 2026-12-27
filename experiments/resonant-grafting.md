@@ -10,6 +10,12 @@ FFT analysis of several short BODY sections selects peaks above the surrounding 
 
 Each selected frequency is measured at up to sixteen points to estimate its decay. Uncertain estimates use the median of successful estimates, or three seconds if none succeed. The lowest retained peak is the frequency reference: peaks at 400 and 940 Hz retain their 2.35 ratio when transposed to 200 and 470 Hz.
 
+### A worked tuning example
+
+If BODY retains peaks at **400 Hz** and **940 Hz**, their ratio is **2.35**. Playing the reference at **200 Hz** places the second mode at **470 Hz**. Each mode keeps its own estimated decay, so a short high ping and a longer low ring do not acquire an identical envelope.
+
+Only the resonant description is transferred from BODY; EXCITE supplies the energy used to play it. Either sample role can accept different material.
+
 ## Excitation and timing
 
 A waveform and position marker show the EXCITE region selected with **C**. With **FUNC**, C controls **TIME**. At 0.50× the read head takes twice as long; pitched excitation drops an octave while resonator tuning remains controlled by the played note.
@@ -29,6 +35,8 @@ Stop the sequencer when fresh analysis is required. Select BODY and confirm once
 After a deliberate sample change, a bounded internal estimate can model the current POSITION and twelve resonators to seed the existing gain control. It is not continuous gain riding. A manual gain edit during the check takes precedence.
 
 ## Native interface
+
+The first pair uses the same METAL GRIT excitation. C changes from POSITION to TIME in the FUNC layer; TIME 0.50× doubles excitation duration without halving the resonator note. The second pair shows two METAL 150 BODY profiles, each with READY status.
 
 <a href="media/rg-metal-grit.png"><img src="media/rg-metal-grit.png" width="304" alt="METAL GRIT on EXCITE. A vertical line marks the position in the waveform."></a> &nbsp; <a href="media/rg-metal-grit-func.png"><img src="media/rg-metal-grit-func.png" width="304" alt="The same METAL GRIT waveform with the FUNC controls visible and TIME at 0.50x."></a>
 
