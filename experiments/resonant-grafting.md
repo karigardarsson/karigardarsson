@@ -6,6 +6,10 @@ Resonant Grafting uses **BODY** to derive up to twelve resonances and **EXCITE**
 
 <a href="media/rg-metal-grit.png"><img src="media/rg-metal-grit.png" width="304" alt="METAL GRIT on EXCITE. A vertical line marks the position in the waveform."></a> &nbsp; <a href="media/rg-metal-grit-func.png"><img src="media/rg-metal-grit-func.png" width="304" alt="The same METAL GRIT waveform with the FUNC controls visible and TIME at 0.50x."></a>
 
+**[▶ RG — Bell Growl](https://karigardarsson.github.io/karigardarsson/#rg-bell-growl)**
+
+*Full 23.128-second RG recording, including the decay.*
+
 **[▶ Play RG with DUM — Listening Room](https://karigardarsson.github.io/karigardarsson/#rg-dum)**
 
 That slow, throaty growl is RG. DUM is playing the bass.
