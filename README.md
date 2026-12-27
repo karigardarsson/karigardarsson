@@ -77,6 +77,10 @@ Compatible themes can be embedded directly into the firmware and run independent
 
 I developed GRLAB to explore a different relationship between sampling and synthesis on the Digitakt II.
 
+<a href="experiments/grlab.md"><img src="experiments/media/grlab-flux-orbit.png" width="304" alt="GRLAB FLUX on the guitar sample at 35% position with ORBIT"></a> <a href="experiments/grlab.md"><img src="experiments/media/grlab-cloud-orbit.png" width="304" alt="GRLAB CLOUD on the same guitar, position and ORBIT settings"></a>
+
+*Same guitar, same spot, same settings. FLUX on the left, CLOUD on the right. Emulator captures.*
+
 One of the most interesting things I discovered during development was how much musical potential there was in using unusually long grains at very low densities.
 
 With a piano recording, grain sizes approaching a second and barely any overlap, small movements of the position control produce entirely different musical phrases. The piano retains its character, but the timing and relationship between notes begin to change.
@@ -104,10 +108,6 @@ The analysis runs on the Digitakt II's ColdFire processor, allowing the SHARC DS
 
 [Explore GRLAB](experiments/grlab.md)
 
-<a href="experiments/grlab.md"><img src="experiments/media/grlab-flux-orbit.png" width="304" alt="GRLAB FLUX on the guitar sample at 35% position with ORBIT"></a> <a href="experiments/grlab.md"><img src="experiments/media/grlab-cloud-orbit.png" width="304" alt="GRLAB CLOUD on the same guitar, position and ORBIT settings"></a>
-
-*Same guitar, same spot, same settings. FLUX on the left, CLOUD on the right. Emulator captures.*
-
 <details>
 <summary>Try the long-grain idea</summary>
 
@@ -126,6 +126,10 @@ What would it sound like to play a piece of metal with a human voice?
 
 Resonant Grafting is an instrument I developed to explore the relationship between the sound that excites a physical object and the resonant properties of the object itself.
 
+<a href="experiments/resonant-grafting.md"><img src="experiments/media/rg-metal-grit.png" width="304" alt="RG with METAL GRIT loaded and POSITION visible"></a> <a href="experiments/resonant-grafting.md"><img src="experiments/media/rg-metal-grit-func.png" width="304" alt="The same METAL GRIT sample with FUNC controls and TIME at 0.50x"></a>
+
+*Emulator captures of experimental builds. The same sample is shown on both pages; TIME changes excitation speed independently of resonator tuning.*
+
 One sample provides the excitation. The other defines the resonant character of the instrument. A bank of twelve resonators creates an instrument with characteristics borrowed from both recordings.
 
 A rimshot can excite the resonances of a piece of metal. A vocal recording can introduce constantly changing energy into the same resonant structure.
@@ -139,10 +143,6 @@ During development, three sounds caught my attention. A banjo-like pluck, a bell
 During one of my early hardware tests, I sat down to check a few changes and ended up playing it for 45 minutes. That's usually a good sign.
 
 [Explore Resonant Grafting](experiments/resonant-grafting.md)
-
-<a href="experiments/resonant-grafting.md"><img src="experiments/media/rg-metal-grit.png" width="304" alt="RG with METAL GRIT loaded and POSITION visible"></a> <a href="experiments/resonant-grafting.md"><img src="experiments/media/rg-metal-grit-func.png" width="304" alt="The same METAL GRIT sample with FUNC controls and TIME at 0.50x"></a>
-
-*Emulator captures of experimental builds. The same sample is shown on both pages; TIME changes excitation speed independently of resonator tuning.*
 
 <details>
 <summary>Analysis, performance controls and the resonant body</summary>
@@ -544,6 +544,17 @@ I'd rather spend the available processing power on what makes each instrument in
 
 [Explore GRLAB](experiments/grlab.md)
 
+### Project DARWIN
+*Experimental sound synthesis · Coevolution · Physical modelling*
+
+What happens if you allow synthesis engines to evolve?
+
+I decided to find out.
+
+Two independent development agents — **The Mutator** and **The Parasite** — inherited each other's actual engines, recordings and experimental history. The result spans four generations of new synthesis mechanisms, including instruments whose internal phase history changes how a quiet voice returns.
+
+**[Read and listen through A1 → B1 → A2 → B2 → A3 → B3 → A4](experiments/darwin.md)** · [Start with PALIMPSEST](https://raw.githubusercontent.com/karigardarsson/karigardarsson/main/media/darwin/01-a1-palimpsest.flac)
+
 <details>
 <summary>Firmware architecture and DSP research</summary>
 
@@ -643,15 +654,15 @@ I built an offline space for exploring rhythmic and melodic ideas while keeping 
 
 I designed MOLI as a Christmas present for my nephew.
 
+<a href="moli.md"><img src="media/moli-worlds.png" width="600" alt="MOLI home, Explorer and modulation screens with reactive creatures"></a>
+
+*Software-rendered development screens.*
+
 I wanted to give him an instrument he could explore independently, make musical decisions on and gradually grow into.
 
 One of my earliest design requirements was to make the instrument easy for him to approach without limiting what he could do with it.
 
 Twelve worlds and 228 factory sounds sit behind four immediate controls: **Colour, Shape, Motion and Magic**.
-
-<a href="moli.md"><img src="media/moli-worlds.png" width="600" alt="MOLI home, Explorer and modulation screens with reactive creatures"></a>
-
-*Software-rendered development screens.*
 
 [Explore MOLI](moli.md)
 
@@ -731,6 +742,19 @@ A desktop application for managing samples on the Digitakt II, including browsin
 [Transfer and readback test](experiments/bang.md)
 
 ## Experiments
+
+### Amiga MOD
+
+The Digitakt II already has a perfectly good sequencer.
+
+So I put another one on track 8.
+
+<a href="experiments/amiga-mod.md"><img src="media/wire-riot-comparison.png" width="900" alt="WIRE RIOT's actual four-channel tracker pattern beside A01 track 8 with a single trig at step 1"></a>
+
+**[▶ WIRE RIOT — emulator audio](https://raw.githubusercontent.com/karigardarsson/karigardarsson/main/media/wire-riot-emulator.wav)** · [A tracker inside a sampler](experiments/amiga-mod.md)
+
+*Data visualization, not a device screenshot. The audio is the retained DAC capture; physical WIRE RIOT playback remains unverified.*
+
 
 A collection of synthesis models, unusual interactions and ongoing investigations.
 

@@ -10,6 +10,7 @@ Technical notes on instruments, firmware tools and synthesis research. Experimen
 - [Counterbody](counterbody.md): persistent-body coupling and state capture.
 - [Future Echo](future-echo.md): sequencer lookahead applied to held-note timbre.
 - [Engine 49](engine-49.md): an additional FM-1 synthesis engine derived from an editable processing graph.
+- [Amiga MOD — WIRE RIOT from one trig](amiga-mod.md).
 - [Digitakt II sounds](digitakt-sounds.md) and [additional synths, effects and patches](gear.md).
 - [Additional Syntakt experiments](later.md): CREATURE, BIFURCATION and MOTIF GHOST.
 
@@ -25,7 +26,7 @@ Technical notes on instruments, firmware tools and synthesis research. Experimen
 
 - [Firmware engineering experiments](capitol-55.md): packing, effect selection, interacting voices and emulator limitations.
 - [Synthesis implementation comparison](blind-trial.md).
-- [Iterative synthesis research](darwin.md).
+- [Project DARWIN — four generations with a listening tour](darwin.md).
 - [SY FOLD display controls](sy-fold.md).
 - [+Drive transfer validation](bang.md).
 
