@@ -436,6 +436,76 @@ I contributed the research findings and verification methodology to Modwerk to s
 
 [Research and verification · Modwerk PR #2376](https://github.com/repeat98/modwerk/pull/2376)
 
+### Native Sequencer Research
+*Elektron Syntakt · OS 1.42 · Reverse engineering*
+
+You'd think figuring out when a sequencer advances one step would be fairly straightforward.
+
+I did.
+
+While developing an arpeggiator, Beat Repeat, Song Morph and several other sequencing tools, I started mapping the internal behaviour of the Syntakt sequencer.
+
+A track can be processed without advancing a step. A step can advance without its stored position changing. A requested note doesn't necessarily make it to the audio engine.
+
+These distinctions become rather important when you're trying to build something that plays in time.
+
+#### Mapping the sequencer
+
+The research covered several interconnected systems:
+
+- Native step progression and timing
+- Event scheduling and trigger acceptance
+- Parameter lock handling and lifetime
+- Pattern switching and reloading
+- Sequencer editing and data persistence
+- Song Mode and arrangement management
+
+I documented 47 firmware locations with corresponding verification data and recorded 1,105 bounded native emulator test cases.
+
+#### Shared infrastructure
+
+Several of my projects needed access to the same underlying sequencer behaviour. Independently hooking into those systems for every new modification was becoming increasingly difficult to maintain.
+
+I contributed the findings to Modwerk to support the development of shared sequencing infrastructure for the Syntakt.
+
+The research was merged upstream in November 2026.
+
+[Native sequencer research · Modwerk PR #2372](https://github.com/repeat98/modwerk/pull/2372)
+
+### DSP Memory Architecture
+*Elektron Digitakt II · SHARC+ · ADSP-21569*
+
+I had 228 bytes left.
+
+I wanted another synthesizer.
+
+While developing custom synthesis engines for the Digitakt II, I reached the end of the available L2 memory region in my firmware builder.
+
+This led to a more detailed investigation of the DSP's memory architecture, including firmware loading, memory ownership, cache configuration, stack allocation and the lifetime of existing code and data.
+
+#### Finding room for another instrument
+
+The investigation identified 22,360 bytes of reusable memory previously occupied by a retired synthesis implementation.
+
+Two separate experimental firmware builds made use of this region.
+
+| Instrument | Memory used | Remaining |
+|---|---:|---:|
+| WT LAB | 18,016 bytes | 4,344 bytes |
+| Harmonic Resonator | 19,364 bytes | 2,996 bytes |
+
+Both builds retained the original 228 bytes at the end of the allocated region.
+
+#### Apparently empty memory
+
+I also investigated the possibility of expanding into the processor's L1 memory.
+
+Several regions appeared unused. Establishing whether they were actually available required a closer look at cache reservations, memory aliases, native stacks and hardware behaviour.
+
+The amount of additional L1 memory I could confidently justify allocating at the end of that investigation was **zero bytes**.
+
+A useful result, although admittedly not the one I was hoping for.
+
 <details>
 <summary>Firmware architecture and DSP research</summary>
 
