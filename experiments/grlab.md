@@ -6,6 +6,10 @@ GRLAB plays grains from a Project Pool sample. FLUX and CLOUD share controls and
 
 <a href="media/grlab-flux-orbit.png"><img src="media/grlab-flux-orbit.png" width="304" alt="FLUX on the guitar sample at 35% position with ORBIT selected, white on black"></a> &nbsp; <a href="media/grlab-cloud-orbit.png"><img src="media/grlab-cloud-orbit.png" width="304" alt="CLOUD at the same position with the same guitar and ORBIT settings, black on white"></a>
 
+**[▶ Hear GRLAB — organ, piano and singing voice](https://karigardarsson.github.io/karigardarsson/#grlab-organ-original)**
+
+*Original samples and GRLAB recordings, with the recorded Size / Density settings.*
+
 ## Ambient Bloom
 
 The bank contains 32 editable presets. Ambient Bloom in slot 01 uses **SIZE 200 ms** and **DENSITY 5×**. Longer guitar/piano grains around 600–1000 ms with density around 0.8–1.2× provide a different low-overlap sound.
