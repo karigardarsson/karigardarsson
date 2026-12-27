@@ -506,6 +506,44 @@ The amount of additional L1 memory I could confidently justify allocating at the
 
 A useful result, although admittedly not the one I was hoping for.
 
+### GRLAB — DSP Performance & Profiling
+*Digitakt II · Granular synthesis · SHARC+*
+
+Some of my favourite sounds in GRLAB come from a handful of unusually long grains with barely any overlap.
+
+Naturally, I wanted to know what would happen with 32 of them running simultaneously.
+
+#### Measuring the cost of granular synthesis
+
+While investigating the feasibility of bringing GRLAB into the DigiKit modular environment, I measured the execution cost of both synthesis engines using the compiled DSP code in a SHARC emulator.
+
+FLUX processes its stereo channels independently. CLOUD uses a shared stereo grain engine.
+
+The difference becomes increasingly apparent as the number of active grains increases.
+
+| Active grains | FLUX | CLOUD |
+|---:|---:|---:|
+| 8 | 77,084 | 65,560 |
+| 16 | 136,476 | 95,674 |
+| 24 | 195,868 | 125,816 |
+| 32 | 255,262 | 156,301 |
+
+*Steady-state instruction counts per stereo block of 32 samples at 48 kHz. GRLAB Direct 05. Controlled stress tests in emulation.*
+
+At 32 active grains, CLOUD required approximately 39% fewer instructions than FLUX.
+
+The investigation also covered grain creation, startup costs, normal playback, peak workloads and the processing budget available for polyphonic instruments.
+
+#### How many grains do I actually want?
+
+FLUX was designed around discontinuity, irregular movement and distinct grain boundaries. CLOUD was designed to accommodate dense, overlapping textures.
+
+Giving both engines identical processing limits makes very little musical sense to me.
+
+I'd rather spend the available processing power on what makes each instrument interesting to play.
+
+[Explore GRLAB](experiments/grlab.md)
+
 <details>
 <summary>Firmware architecture and DSP research</summary>
 
