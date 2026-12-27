@@ -653,9 +653,12 @@ I built an offline space for exploring rhythmic and melodic ideas while keeping 
 <td><a href="media/mss-kick-pattern.jpg"><img src="media/mss-kick-pattern.jpg" width="220" alt="Kick Pattern preview with hits and accents across 16 steps"></a></td>
 <td><a href="media/mss-related-versions.jpg"><img src="media/mss-related-versions.jpg" width="220" alt="Related Versions with an alternate kick pattern for comparison"></a></td>
 </tr>
+<tr>
+<td><a href="media/mss-phrase-map.jpg"><img src="media/mss-phrase-map.jpg" width="220" alt="Phrase Map showing six lanes across a 64-step phrase"></a></td>
+<td><a href="media/mss-focused-region.jpg"><img src="media/mss-focused-region.jpg" width="220" alt="Focused Region with kick hits and editing controls for steps 1–16"></a></td>
+<td><a href="media/mss-song-sketch-arrange.jpg"><img src="media/mss-song-sketch-arrange.jpg" width="220" alt="Song Sketch arranging ideas into a saved Intro section"></a></td>
+</tr>
 </table>
-
-<a href="musical-starting-surface.md"><img src="media/mss-song-sketch.png" width="220" alt="Song Sketch section workspace and manual transfer guidance"></a>
 
 *Android development captures. This showcase does not distribute the commercial application or its pattern library.*
 
