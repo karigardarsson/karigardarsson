@@ -4,6 +4,8 @@
 
 Resonant Grafting uses **BODY** to derive up to twelve resonances and **EXCITE** to play them. For example, a metal recording can supply the resonant body while a click supplies the excitation. Either role accepts other sample material.
 
+<a href="media/rg-metal-grit.png"><img src="media/rg-metal-grit.png" width="304" alt="METAL GRIT on EXCITE. A vertical line marks the position in the waveform."></a> &nbsp; <a href="media/rg-metal-grit-func.png"><img src="media/rg-metal-grit-func.png" width="304" alt="The same METAL GRIT waveform with the FUNC controls visible and TIME at 0.50x."></a>
+
 ## BODY analysis
 
 FFT analysis of several short BODY sections selects peaks above the surrounding noise, separated by at least 25 Hz. Unused modes remain silent when fewer than twelve suitable peaks are found.
@@ -37,8 +39,6 @@ After a deliberate sample change, a bounded internal estimate can model the curr
 ## Native interface
 
 The first pair uses the same METAL GRIT excitation. C changes from POSITION to TIME in the FUNC layer; TIME 0.50× doubles excitation duration without halving the resonator note. The second pair shows two METAL 150 BODY profiles, each with READY status.
-
-<a href="media/rg-metal-grit.png"><img src="media/rg-metal-grit.png" width="304" alt="METAL GRIT on EXCITE. A vertical line marks the position in the waveform."></a> &nbsp; <a href="media/rg-metal-grit-func.png"><img src="media/rg-metal-grit-func.png" width="304" alt="The same METAL GRIT waveform with the FUNC controls visible and TIME at 0.50x."></a>
 
 <a href="media/rg-metal-150-analysis.png"><img src="media/rg-metal-150-analysis.png" width="304" alt="METAL 150 on the BODY page. The first of twelve bars is tallest and the status reads READY."></a> &nbsp; <a href="media/rg-metal-150-body.png"><img src="media/rg-metal-150-body.png" width="304" alt="METAL 150 on the BODY page with a different resonance profile and the word READY."></a>
 

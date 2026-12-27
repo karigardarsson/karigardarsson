@@ -4,6 +4,8 @@
 
 GRLAB plays grains from a Project Pool sample. FLUX and CLOUD share controls and stored values while providing different grain behaviour.
 
+<a href="media/grlab-flux-orbit.png"><img src="media/grlab-flux-orbit.png" width="304" alt="FLUX on the guitar sample at 35% position with ORBIT selected, white on black"></a> &nbsp; <a href="media/grlab-cloud-orbit.png"><img src="media/grlab-cloud-orbit.png" width="304" alt="CLOUD at the same position with the same guitar and ORBIT settings, black on white"></a>
+
 ## Ambient Bloom
 
 The bank contains 32 editable presets. Ambient Bloom in slot 01 uses **SIZE 200 ms** and **DENSITY 5×**. Longer guitar/piano grains around 600–1000 ms with density around 0.8–1.2× provide a different low-overlap sound.
@@ -71,8 +73,6 @@ DRIFT, ORBIT and FOLD provide continuous pitch motion between notes. FIELD advan
 ## Native interface
 
 The first pair uses the **same guitar, position and ORBIT settings**: FLUX left, CLOUD right. The second pair shows SPREAD on FLUX and FIELD FOLD on CLOUD.
-
-<a href="media/grlab-flux-orbit.png"><img src="media/grlab-flux-orbit.png" width="304" alt="FLUX on the guitar sample at 35% position with ORBIT selected, white on black"></a> &nbsp; <a href="media/grlab-cloud-orbit.png"><img src="media/grlab-cloud-orbit.png" width="304" alt="CLOUD at the same position with the same guitar and ORBIT settings, black on white"></a>
 
 <a href="media/grlab-flux-spread.png"><img src="media/grlab-flux-spread.png" width="304" alt="FLUX with a guitar sample. SPREAD is set to 25% and the description reads Companion separation."></a> &nbsp; <a href="media/grlab-cloud.png"><img src="media/grlab-cloud.png" width="304" alt="CLOUD on the same guitar sample. FIELD is set to FOLD and the grains fan out from the centre."></a>
 

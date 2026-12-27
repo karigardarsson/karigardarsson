@@ -5,6 +5,15 @@ I developed STJÓRINN around the way I work with multiple hardware synthesizers 
 
 I wanted to be able to select an instrument, play it from a keyboard, record the performance into the Digitakt and immediately continue working within the Elektron sequencing environment.
 
+```mermaid
+flowchart LR
+  K["STJÓRINN / SMK-37 PRO"] -->|"USB notes"| S["SLÁTRARINN / MIDI bridge"]
+  S -->|"Record into active MIDI track"| D["Digitakt II"]
+  D -->|"USB sequence playback"| V["SLÁTRARINN / sound engine"]
+```
+
+*The observed MIDI workflow, not a diagram of every physical cable or audio output.*
+
 ## Controller design
 
 - 37 velocity-sensitive keys
@@ -20,15 +29,6 @@ These describe the controller implementation. The complete USB performance route
 ## Hardware integration
 
 The controller has been tested in a three-device configuration consisting of the SMK-37 PRO, SLÁTRARINN and Digitakt II.
-
-```mermaid
-flowchart LR
-  K["STJÓRINN / SMK-37 PRO"] -->|"USB notes"| S["SLÁTRARINN / MIDI bridge"]
-  S -->|"Record into active MIDI track"| D["Digitakt II"]
-  D -->|"USB sequence playback"| V["SLÁTRARINN / sound engine"]
-```
-
-*The observed MIDI workflow, not a diagram of every physical cable or audio output.*
 
 User hardware testing on **25 December 2026** confirmed note recording and playback, velocity, note duration, STOP behaviour, pattern switching, Song Mode and Project reload. The test included A01 → A02 → A01 and returning to the saved Project.
 

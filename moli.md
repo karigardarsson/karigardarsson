@@ -7,6 +7,10 @@ I wanted to give him an instrument he could explore independently, make musical 
 
 One of my earliest design requirements was to make the instrument easy for him to approach without limiting what he could do with it.
 
+<a href="media/moli-worlds.png"><img src="media/moli-worlds.png" width="768" alt="MOLI screen comparison: Moon Garden at rest and with a held note, Beep Buddy Explorer, and animated modulation characters"></a>
+
+*Existing development-screen composite. The home view keeps four macros available, Explorer exposes deeper controls, and LFO views give modulation a visual identity. These are software-rendered screens, not photographs of the FM-1.*
+
 ## Twelve sound worlds
 
 MOLI contains **228 factory sounds** organised into **twelve distinct worlds**, each with its own visual identity.
@@ -16,10 +20,6 @@ Animated creatures and landscapes respond to the instrument, providing visual fe
 Four primary controls give access to the underlying synthesis engines.
 
 **Colour · Shape · Motion · Magic**
-
-<a href="media/moli-worlds.png"><img src="media/moli-worlds.png" width="768" alt="MOLI screen comparison: Moon Garden at rest and with a held note, Beep Buddy Explorer, and animated modulation characters"></a>
-
-*Existing development-screen composite. The home view keeps four macros available, Explorer exposes deeper controls, and LFO views give modulation a visual identity. These are software-rendered screens, not photographs of the FM-1.*
 
 ## Sound design
 

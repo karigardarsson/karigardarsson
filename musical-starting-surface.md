@@ -7,6 +7,10 @@ The project grew out of my work on a [Teensy-based MIDI controller](https://gith
 
 One of my earliest design requirements was that the musician should remain responsible for every creative decision.
 
+<a href="media/mss-current-idea.png"><img src="media/mss-current-idea.png" width="300" alt="Musical Starting Surface Current Idea with six empty lanes and Build and Free modes"></a> <a href="media/mss-start-phrase.png"><img src="media/mss-start-phrase.png" width="300" alt="Start a Phrase: choose which lanes to retain and a length of 16, 32, 64 or 128 steps"></a>
+
+*Existing Android development captures. Current Idea separates the six parts; starting a phrase makes the choice of lanes and length explicit.*
+
 ## Exploring musical ideas
 
 The application contains a library of rhythmic and melodic patterns, tools for exploring variations and a six-track workspace for developing ideas.
@@ -19,10 +23,6 @@ Rather than committing to a complete arrangement, you can explore individual mus
 - Guided and unrestricted exploration
 - Variation, comparison and development of existing ideas
 - Song sketches with independently editable sections
-
-<a href="media/mss-current-idea.png"><img src="media/mss-current-idea.png" width="300" alt="Musical Starting Surface Current Idea with six empty lanes and Build and Free modes"></a> <a href="media/mss-start-phrase.png"><img src="media/mss-start-phrase.png" width="300" alt="Start a Phrase: choose which lanes to retain and a length of 16, 32, 64 or 128 steps"></a>
-
-*Existing Android development captures. Current Idea separates the six parts; starting a phrase makes the choice of lanes and length explicit.*
 
 ## From a pattern to a song
 
