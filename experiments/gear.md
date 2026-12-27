@@ -2,11 +2,11 @@
 
 [Korg NTS-3](#korg-nts-3) · [UNO Synth PRO X](#uno-synth-pro-x) · [FM-1](#fm-1) · [Teensy](#teensy-41) · [STM32](#stm32) · [Digitakt II](#digitakt-ii) · [Syntakt](#syntakt)
 
-These are notes on my own builds and patches. Most of them still live on my computer.
+Technical notes on instrument builds, effects and patch collections. Most are personal or experimental projects rather than public releases.
 
 ## Korg NTS-3
 
-I’ve got 15 separate effects for the NTS-3. Three of them are called NEBULA.
+Fifteen NTS-3 effects, including three independently identified NEBULA variants.
 
 | Effect | What it does |
 | --- | --- |
@@ -51,7 +51,7 @@ I tried the original NEBULA on my NTS-3. CLOUD and ONE passed the software tests
 | Blaut steypa | Play a low D, A and E and let them run into each other. |
 | Starfsmannainngangur | Change the top note while the bottom two stay put. |
 
-**PLASTVEISLA** · 64 more. Rubbery basses, short FM plucks, bells, dry disco stabs, a few bright pads and, according to my notes, some sounds with the confidence of a doorbell.
+**PLASTVEISLA** · 64 more. Rubbery basses, short FM plucks, bells, dry disco stabs, a few bright pads.
 
 **UNO 256 PLAY** · A playing guide for all 256 slots, with a tempo, pattern length and something to try on each sound.
 

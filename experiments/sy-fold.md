@@ -1,39 +1,7 @@
-# Does everything have to be a wave?
+# SY FOLD display controls
 
-*Syntakt · SY FOLD*
+SY FOLD folds waveform peaks back on themselves. Its control-display revision uses 17×17-pixel graphics: SHAP shows circle, diamond and triangle forms; FOLD shows corners; BIAS shows an offset; and FENV represents the envelope. PM RATIO retained its existing graphic, while OVER returned to the familiar native meter. All 25 software display tests passed. These changes affected the display only and did not establish a change in sound.
 
-SY FOLD is a Syntakt synth that bends the peaks of a waveform back on themselves. I sent ChatGPT a video of the screen as I turned the knobs.
+[GRLAB](grlab.md) · [Projects](README.md) · [Profile](../README.md)
 
-> **Me**\
-> PM RATIO is the only really good one. All the other wave stuff is rubbish.
-
-> **Me**\
-> Does everything have to be a wave?
-
-> **Me**\
-> Can’t we have some straight lines or triangles or something other than crap waves that barely change?
-
-Each knob gets a 17 × 17 pixel graphic. For SHAP we fitted a circle, a diamond and a triangle into that space. FOLD got sharp corners, BIAS leaned to one side and FENV showed the envelope.
-
-PM RATIO survived pixel for pixel.
-
-I sent the revised screen back to ChatGPT. Here’s what we each made of the drive graphic.
-
-> **ChatGPT**\
-> OVER · Very good. The clipping curve is easy to understand.
-
-> **Me**\
-> Drive looks weird though. There’s been a meter, that little round meter, on every Elektron box. Is there no logical thinking going on here?
-
-I’ve spent a ridiculous amount of time trying to get rid of the stock Elektron meters.
-
-Anyway, we put that one back.
-
-The other six graphics stayed the same. All 25 software tests passed. These changes only affected the display.
-
-A few messages later I got round to the sound.
-
-> **Me**\
-> I find FOLD always ends up with this uncomfortable resonance, sort of a tickle in the nose, bzzz something.
-
-[Back to the lab](README.md) · [Designing the GRLAB screen](grlab.md)
+<a id="does-everything-have-to-be-a-wave"></a>

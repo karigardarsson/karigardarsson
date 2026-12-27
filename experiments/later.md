@@ -1,29 +1,16 @@
-# Three more for later
+# Additional Syntakt experiments
 
-*Syntakt · November 2026*
+**CREATURE:** an artificial-throat model with vowel, vocal-fold closure, airflow and LIFE controls.
 
-I found another three experiments filed under a slightly different spelling of “look at later”. Two make sounds and the third writes notes for another track.
+**BIFURCATION:** an oscillator experiment with an EDGE control around the transition from repeating to non-repeating behaviour.
 
-## CREATURE
+**MOTIF GHOST:** proposes Pocket, Answer and Stitch counterphrases for another track. Pocket fills gaps with quieter notes; Answer fits a shortened reversed phrase into a rest; Stitch rearranges existing pitches and timing. Replies can be auditioned before acceptance into an empty track as ordinary editable sequencer notes.
 
-An artificial throat. You can change the vowel, how firmly the vocal folds close and how much air gets through. The fourth knob is called **LIFE**.
+Build and software tests are recorded; musical hardware evaluation remains open.
 
-## BIFURCATION
+[Projects](README.md) · [Profile](../README.md)
 
-Push the oscillator hard enough and the waveform stops repeating. I wanted a knob right where it starts to lose the plot. **EDGE**.
-
-## MOTIF GHOST
-
-I wanted the Syntakt to listen to a phrase on one track and come up with a reply on another.
-
-- **Pocket** slips quieter notes into the gaps.
-- **Answer** fits a shortened, reversed version of the phrase into the longest rest.
-- **Stitch** rearranges the original pitches and the spaces between them.
-
-You can audition the reply before committing it to an empty track. If you keep it, the new notes are ordinary Syntakt sequencer notes you can edit.
-
-I got all three built and tested in software. I still need to hear what they’re like on the Syntakt.
-
----
-
-[Back to the lab](README.md) · [Operation Capitol 55](capitol-55.md)
+<a id="three-more-for-later"></a>
+<a id="creature"></a>
+<a id="bifurcation"></a>
+<a id="motif-ghost"></a>

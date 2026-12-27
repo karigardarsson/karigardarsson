@@ -1,132 +1,69 @@
-# Hey, I'm Kári
+# Kári Garðarsson
 
-I'm from Iceland. I make music and mods for the Digitakt II and Syntakt.
-
-[Digitakt II](#digitakt-ii) · [Syntakt](#syntakt) · [LUMEN](lumen.md) · [Modular+](modular-plus.md) · [Instruments](#instruments) · [Synths, effects and patches](https://github.com/karigardarsson/karigardarsson/blob/main/experiments/gear.md) · [More projects](#more-projects) · [Experiments](experiments/README.md)
+Synthesizers, firmware modifications and music tools for Digitakt II, Syntakt and related hardware.
 
 ## Digitakt II
 
-### [Sample Editing Pack](https://github.com/karigardarsson/digitakt-ii-research/tree/main/sample-editing)
+- [Sample Editing Pack](https://github.com/karigardarsson/digitakt-ii-research/tree/main/sample-editing): SmartSlice, SampleLAB, Universal Zoom up to 64× and SLICE CFADE. Windows and Mac builders use the user's official OS 1.17 file.
+- [Digitakt II QoL](https://github.com/karigardarsson/digitakt-ii-research/tree/main/qol): 18 individually selectable options for parameter-lock visibility, editing and workflow.
+- [All-in-One](https://github.com/karigardarsson/digitakt-ii-research/blob/main/docs/ALL_IN_ONE_v0.3.0.md): experimental Windows beta with Musical WAVE, Déjà Vu, Plaits and four DX7 banks.
+- [+Drive Browser](drive-browser.md): browse samples, transfer WAVs in either direction and verify uploaded audio by reading it back.
 
-[SmartSlice](https://github.com/karigardarsson/digitakt-ii-research/blob/main/sample-editing/smartslice.md) found 11 slices in this two-second drum fill. It adds **SMART** to CREATE SLICE GRID. You can still move the markers in the usual editor.
+<a href="https://github.com/karigardarsson/digitakt-ii-research/tree/main/sample-editing"><img src="media/rockfill.png" width="256" alt="SmartSlice result on a drum fill"></a> <a href="https://github.com/karigardarsson/digitakt-ii-research/tree/main/sample-editing"><img src="media/samplelab.gif" width="256" alt="SampleLAB SmartChop and trim"></a>
 
-<a href="https://github.com/karigardarsson/digitakt-ii-research/blob/main/sample-editing/smartslice.md"><img src="media/rockfill.png" width="256" alt="SmartSlice on a drum fill"></a> <a href="https://github.com/karigardarsson/digitakt-ii-research/blob/main/sample-editing/samplelab.md"><img src="media/samplelab.gif" width="256" alt="SampleLAB SmartChop and trim"></a>
-
-*Emulator screens. I used the drum recording to supply the waveform for the SmartSlice screen.*
-
-I built an editor for new recordings, then wanted it for everything I already had on the +Drive. If I want the snare on its own, [SampleLAB](https://github.com/karigardarsson/digitakt-ii-research/blob/main/sample-editing/samplelab.md) lets me trim it and save it to the **+Drive** or the project’s **sample pool**.
-
-[Universal Zoom](https://github.com/karigardarsson/digitakt-ii-research/blob/main/sample-editing/zoom.md) goes up to 64×. [CFADE](https://github.com/karigardarsson/digitakt-ii-research/blob/main/sample-editing/cfade.md) smooths out the loop point.
-
-[Windows and Mac downloads](https://github.com/karigardarsson/digitakt-ii-research/tree/main/sample-editing) · [All controls](https://github.com/karigardarsson/digitakt-ii-research/blob/main/sample-editing/docs/HOW_TO.md)
-
-### [Digitakt II QoL](https://github.com/karigardarsson/digitakt-ii-research/tree/main/qol)
-
-I can see which steps have parameter locks, check where a paste will land and compare a value with the one I saved. There are 18 options I can switch on individually.
-
-<img src="media/saved-now.png" width="256" alt="Digitakt II showing saved and current sample start values">
-
-### [All-in-One](https://github.com/karigardarsson/digitakt-ii-research/blob/main/docs/ALL_IN_ONE_v0.3.0.md)
-
-I added [Musical WAVE](https://github.com/karigardarsson/digitakt-ii-research/blob/main/docs/musical-wave.md) so I could tune WAVE to a scale. This Windows beta also includes Déjà Vu, [Plaits and four DX7 banks](https://github.com/karigardarsson/digitakt-ii-research/blob/main/docs/plaits.md).
-
-[Digitakt II releases](https://github.com/karigardarsson/digitakt-ii-research/releases) · [Credits](https://github.com/karigardarsson/digitakt-ii-research/blob/main/all-in-one/THIRD_PARTY_NOTICES.md)
+*Emulator captures; the drum recording supplies the waveform in the SmartSlice screen.*
 
 ## Syntakt
 
-### [Syntakt MAX](syntakt.md)
+[Syntakt MAX](syntakt.md) brings together community firmware modifications, a 31-wave SY CHORD bank and a Windows builder. [Highway](https://github.com/laikrodiz/syntakt) added the arpeggiator and Scenes in later versions. The original public MAX release uses OS 1.41; the personal OS 1.42 setup is described separately.
 
-MAX was my first public firmware project. I put together a collection of community mods, worked on the 31-wave bank for SY CHORD and made a Windows app for building the firmware.
-
-[Highway](https://github.com/laikrodiz/syntakt) later joined in and added the arpeggiator and Scenes. I've kept working on my own branch too.
-
-[MAX 1.0 for OS 1.41](syntakt.md#original-max-10) · [My OS 1.42 setup](syntakt.md#my-os-142-setup) · [Credits](https://github.com/karigardarsson/Synthack-OS/blob/syntakt-max-release/tools/max/release_1_0/ATTRIBUTION.md)
-
-### [Syntakt QoL](syntakt-qol.md)
-
-I can colour-code the tracks and patterns, see which pages have trigs and jump to another pattern on the next step.
+[Syntakt QoL](syntakt-qol.md) adds 16 optional display and workflow features, including track and pattern colours, parameter-lock colours and pattern navigation.
 
 <a href="syntakt-qol.md"><img src="media/syntakt-qol.png" width="384" alt="Syntakt QoL options and colour editors"></a>
 
-[All 16 options and the colour controls](syntakt-qol.md)
+## LUMEN
 
-## [LUMEN](lumen.md)
+[LUMEN](lumen.md) is a Windows LED theme editor for Digitakt II and Syntakt, with individual colours, layered motion, live MIDI preview and compatible baked startup themes.
 
-I wanted to be able to tell which page I was editing and which one was playing just by looking at the lights. In this Digitakt theme I'm editing page 2 in red while page 3 plays in green.
+<a href="lumen.md"><img src="media/lumen-pattern.gif" width="448" alt="LUMEN Windows pattern preview with separate editing and playback indicators"></a>
 
-<a href="lumen.md"><img src="media/lumen-pattern.gif" width="448" alt="LUMEN pattern preview with amber notes, a magenta playhead, page 2 red and page 3 green"></a>
+## Modular+
 
-I built LUMEN on Windows to design LED themes for my Digitakt II and Syntakt. I can give the empty steps a white glow, make a row of buttons breathe together or send a wave across the panel.
+[Modular+](modular-plus.md) provides a personal Windows firmware builder for each device, with saved module selections, dependency information and memory checks.
 
-[Inside LUMEN Studio](lumen.md)
-
-## [Modular+](modular-plus.md)
-
-I made a Windows firmware builder for each box. I can save the combination of mods I use every day, try a different set and see what fits.
-
-<a href="modular-plus.md#digitakt-ii"><img src="media/modular-digitakt.png" width="286" alt="Digitakt II Modular+"></a> &nbsp; <a href="modular-plus.md#syntakt"><img src="media/modular-syntakt.png" width="286" alt="Syntakt Modular+"></a>
-
-[Digitakt II builder](modular-plus.md#digitakt-ii) · [Syntakt builder](modular-plus.md#syntakt)
+<a href="modular-plus.md#digitakt-ii"><img src="media/modular-digitakt.png" width="286" alt="Digitakt II Modular+"></a> <a href="modular-plus.md#syntakt"><img src="media/modular-syntakt.png" width="286" alt="Syntakt Modular+"></a>
 
 ## Instruments
 
-### [Synthesis DNA](https://github.com/karigardarsson/synthesis-dna)
+- [Synthesis DNA](https://karigardarsson.github.io/synthesis-dna/): a twelve-voice browser synth that derives five editable patches from a recording.
+- [GRLAB](experiments/grlab.md): sample-based granular synthesis with FLUX and CLOUD renderers, editable presets and continuous FIELD pitch motion.
+- [Resonant Grafting](experiments/resonant-grafting.md): two sample roles and twelve resonators, with BODY analysis, independent excitation timing and evolving resonance controls.
+- [Counterbody](experiments/counterbody.md): a browser prototype with a fresh string coupled to a persistent vibrating body. Its Syntakt port remains unresolved.
+- [Future Echo](experiments/future-echo.md): experimental synthesis in which an upcoming sequencer chord affects the timbre of a currently held note.
 
-I wanted to see if a sample could tell me how to wire up a synth. Pick a bit of a recording and you get five patches. You can throw the recording away afterwards.
-
-**[Play it in your browser](https://karigardarsson.github.io/synthesis-dna/)** · [54 seconds](https://github.com/karigardarsson/synthesis-dna#54-seconds)
-
-### [GRLAB](experiments/grlab.md)
-
-I made a granular synth for the Digitakt II, then pulled it apart to get a smoother sound. I missed what the old one did to a piano loop. You can switch between the two while you play.
-
-<a href="experiments/grlab.md"><img src="experiments/media/grlab-flux-orbit.png" width="256" alt="FLUX on guitar"></a> <a href="experiments/grlab.md"><img src="experiments/media/grlab-cloud-orbit.png" width="256" alt="CLOUD on the same guitar"></a>
-
-### [Resonant Grafting](experiments/resonant-grafting.md)
-
-Two samples and twelve resonators on the Digitakt II. I can play the ringing part of a piece of metal with a rimshot, slow the rimshot down and keep playing the metal in tune.
+<a href="experiments/grlab.md"><img src="experiments/media/grlab-flux-orbit.png" width="256" alt="GRLAB FLUX on guitar"></a> <a href="experiments/grlab.md"><img src="experiments/media/grlab-cloud-orbit.png" width="256" alt="GRLAB CLOUD on the same guitar"></a>
 
 <a href="experiments/resonant-grafting.md"><img src="experiments/media/rg-metal-grit.png" width="256" alt="Resonant Grafting with METAL GRIT loaded"></a>
 
-| [Counterbody](experiments/counterbody.md) · Browser | [Future Echo](experiments/future-echo.md) · Digitakt II |
-| --- | --- |
-| Play C C **G**. Now play C E **G**. What did the E do to the G? | Hold an **A**. Change the next chord in the sequencer. What happens to the A while you’re still holding it? |
-| The string is new. The body is still vibrating from the last note. | The sequencer knows what’s coming. I let the synth look. |
-
-[Sample DNA](experiments/sample-dna.md) · I wanted to tap a glass, record it on the Digitakt and play a Syntakt synth that rings like the glass. Then change it to a kalimba halfway through the song.
-
-[Slice Instrument](experiments/patterns-and-songs.md#slice-instrument-01) · How far up the keyboard can I stretch one recorded piano note before I want another one?
-
 ## More projects
 
-[2600 Discovery Lab](https://karigardarsson.github.io/discovery-2600/?discovery) - Open it next to a Behringer 2600. It shows you which fader to move or where to plug in a cable, then what to listen for. [Íslenska](https://karigardarsson.github.io/discovery-2600/?discovery&lang=is)
-
-[MIDI Swiss Army Knife](https://github.com/karigardarsson/midi-swiss-army-knife) - A Teensy-based MIDI controller I built around the Digitakt II. In MIX LAB I can start with a kick, browse rhythm variations and send the one I want to a track.
-
-[Lunar Apparatus](https://github.com/karigardarsson/lunar-apparatus) - An instrument I'm building around a Daisy Seed, with a touchscreen, live sampling and resynthesis.
-
-[+Drive Browser](drive-browser.md) - I can browse samples on my Digitakt II, send WAVs from Windows and save samples back to the PC. The app reads each upload back to check the audio.
-
-[Pattern LAB, Garden and Song Mode](experiments/patterns-and-songs.md) - How much of a song can I get out of A01 before I have to make a copy?
-
-## Experiments
-
-[Engine 49](experiments/engine-49.md) - I tried breeding synth engines on the FM-1. One of the presets is still called Nurgle.
-
-[Drum Mutants](experiments/drum-mutants.md) - Six drum synths for the Syntakt, including a shaker made of colliding particles and a drum that cracks a bit more every time I hit it hard enough.
-
-[The blind trial](experiments/blind-trial.md) - I gave three Codex agents the same starting code and the same prompt to see if they'd build the same synth.
-
-[Project Darwin](experiments/darwin.md) - Two Codex sessions, a Mutator and a Parasite. Each had to work with whatever the other one left behind.
-
-[Capitol 55](experiments/capitol-55.md) - Eight Codex experiments and the one that changed how I test my firmware.
-
-> I sent eight agents into the mines to waste some tokens.
->
-> One of them came back with regulatory authority.
-
-[Browse all the experiments](experiments/README.md)
+- [2600 Discovery Lab](https://karigardarsson.github.io/discovery-2600/?discovery): guided fader and patch-cable experiments for the Behringer 2600. [Íslenska](https://karigardarsson.github.io/discovery-2600/?discovery&lang=is).
+- [MIDI Swiss Army Knife](https://github.com/karigardarsson/midi-swiss-army-knife): a Teensy-based MIDI controller developed around Digitakt II.
+- [Lunar Apparatus](https://github.com/karigardarsson/lunar-apparatus): a Daisy Seed instrument platform for live sampling and resynthesis.
+- [Synths, effects and patches](experiments/gear.md): additional hardware instruments, effects and patch collections.
+- [Experimental projects](experiments/README.md): synthesis mechanisms, pattern tools and engineering findings, with validation limits recorded per project.
 
 ---
 
-I use ChatGPT to bounce ideas around and Codex for much of the research, programming and testing. Much of my Digitakt II work builds on [DigiKit by Em D](https://github.com/ElekLabs/digikit). Individual projects have their own credits and licences.
+Development uses ChatGPT for discussion and Codex for research, programming and testing. Digitakt II modifications include work built on [DigiKit by Em D and contributors](https://github.com/ElekLabs/digikit). Individual projects retain their credits and licences.
+
+<a id="hey-im-kári"></a>
+<a id="sample-editing-pack"></a>
+<a id="digitakt-ii-qol"></a>
+<a id="all-in-one"></a>
+<a id="syntakt-max"></a>
+<a id="syntakt-qol"></a>
+<a id="synthesis-dna"></a>
+<a id="grlab"></a>
+<a id="resonant-grafting"></a>
+<a id="experiments"></a>
