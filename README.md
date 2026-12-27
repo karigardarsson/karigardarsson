@@ -413,6 +413,29 @@ A substantial part of my work involves understanding existing hardware well enou
 
 Over the course of developing custom instruments and firmware, I've built up a collection of research, development tools, emulators and testing environments that I continue to use across projects.
 
+### Syntakt CPU2
+*Processor architecture · Memory ownership · Firmware loading*
+
+At some point I wanted to know whether I'd actually run out of memory or whether I'd simply run out of memory I knew how to use.
+
+There's a fairly important distinction.
+
+While developing additional synthesis engines for the Syntakt, I investigated the boot process, memory layout and runtime behaviour of its second processor.
+
+The investigation identified separate memory requirements for loading and executing custom synthesis engines.
+
+- 54,720 bytes of temporary boot storage
+- 128 KiB of private DDR for executable code and runtime state
+- Independent validation of memory boundaries and initialization behaviour
+
+The original 64 KiB limit turned out to be a restriction in my own development environment.
+
+An experimental build containing multiple synthesis engines, including FIBER and ORIGAMI, reached 110,340 bytes of runtime allocation in emulation.
+
+I contributed the research findings and verification methodology to Modwerk to support further development of CPU2 engine loading.
+
+[Research and verification · Modwerk PR #2376](https://github.com/repeat98/modwerk/pull/2376)
+
 <details>
 <summary>Firmware architecture and DSP research</summary>
 
