@@ -170,6 +170,8 @@ SLÁTRARINN is an electronic instrument I'm developing around a Raspberry Pi, a 
 
 The project brings together several of my earlier synthesis experiments, alongside new instruments designed specifically for this platform.
 
+[Explore SLÁTRARINN — eight engines, controls and photographs](slatrarinn.md)
+
 <details>
 <summary>Sound engines, interaction design and hardware workflows</summary>
 
