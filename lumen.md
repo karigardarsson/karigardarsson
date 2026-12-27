@@ -12,7 +12,9 @@ LUMEN lets you design how an instrument's lights behave: choose a key and a colo
 
 Click a key on the panel, then click a colour on the right. Drag across steps or use Ctrl to add more to the selection. With no step selected, the note colour applies to all sixteen steps.
 
-<a href="media/lumen-p15-colours-en.png"><img src="media/lumen-p15-colours-en.png" width="1000" alt="LUMEN Preview 15 in English, showing the Syntakt panel, colour palette and Choose a key controls"></a>
+<p align="center">
+<a href="media/lumen-p15-colours-en.png"><img src="media/lumen-p15-colours-en.png" width="700" alt="LUMEN Preview 15 in English, showing the Syntakt panel, colour palette and Choose a key controls"></a>
+</p>
 
 *Preview 15, English. The colour palette sits beside the panel; Motion, States & layers and the layer count are available from the same view. Click any screenshot for the original full-size image.*
 
@@ -22,7 +24,9 @@ The **06 Syntakt** and **06 Digitakt II** examples deliberately put a green base
 
 Selecting step **06** shows both the underlying colour and the visible result. The **Layer 2 Breathing** button takes you straight to the layer covering the green. Changing the base colour is useful even when a higher layer currently hides it.
 
-<a href="media/lumen-p15-covered-colour-en.png"><img src="media/lumen-p15-covered-colour-en.png" width="1000" alt="Step 06 selected in Preview 15: Colour covered explains Green to Purple and links directly to Layer 2 Breathing"></a>
+<p align="center">
+<a href="media/lumen-p15-covered-colour-en.png"><img src="media/lumen-p15-covered-colour-en.png" width="700" alt="Step 06 selected in Preview 15: Colour covered explains Green to Purple and links directly to Layer 2 Breathing"></a>
+</p>
 
 *The English editor explains the result: **Green → Purple**, with a direct link to the winning layer.*
 
@@ -32,7 +36,9 @@ The highest active layer for the same state wins. Click a key to filter the stac
 
 The **eye** changes whether a layer is enabled in the theme. **S** is a temporary preview solo. Solo the locked base row, or turn off the two covering layers, to reveal the green on 06. The base row itself remains locked.
 
-<a href="media/lumen-p15-layers-is.png"><img src="media/lumen-p15-layers-is.png" width="1000" alt="Icelandic Preview 15 layer inspector: Öndun is visible, Bylgja is covered, and the locked base colour for step 06 is green"></a>
+<p align="center">
+<a href="media/lumen-p15-layers-is.png"><img src="media/lumen-p15-layers-is.png" width="700" alt="Icelandic Preview 15 layer inspector: Öndun is visible, Bylgja is covered, and the locked base colour for step 06 is green"></a>
+</p>
 
 *Digitakt II, Icelandic. **Lög** means layers, **Öndun** breathing and **Bylgja** wave. The inspector identifies the visible layer and the covered ones; it also separates ordinary note, playhead and piano-C states.*
 
@@ -40,7 +46,9 @@ The **eye** changes whether a layer is enabled in the theme. **S** is a temporar
 
 The theme bank has device filters, examples, favourites and your own copies. Open a thumbnail, duplicate a theme to experiment, or import an existing **.lumen** project.
 
-<a href="media/lumen-p15-theme-bank-en.png"><img src="media/lumen-p15-theme-bank-en.png" width="1000" alt="Preview 15 English theme library with Digitakt II and Syntakt examples, Studio 0, Studio 2, favourites, duplicate and export controls"></a>
+<p align="center">
+<a href="media/lumen-p15-theme-bank-en.png"><img src="media/lumen-p15-theme-bank-en.png" width="700" alt="Preview 15 English theme library with Digitakt II and Syntakt examples, Studio 0, Studio 2, favourites, duplicate and export controls"></a>
+</p>
 
 *The English theme bank. Thumbnails show note layers without the Motion Studio overlay; Studio examples include an additional preview path.*
 
@@ -48,7 +56,9 @@ In **Create**, a seed gives Generate a repeatable starting point. **Mutate** cha
 
 Copy A to B, work on B and compare. Click lights in Create to protect them temporarily. PAGE and transport controls remain protected by the generator.
 
-<a href="media/lumen-p15-create-is.png"><img src="media/lumen-p15-create-is.png" width="1000" alt="Preview 15 Create in Icelandic with colour choices, contrast, density, motion, seed, Generate, Mutate and A times B controls"></a>
+<p align="center">
+<a href="media/lumen-p15-create-is.png"><img src="media/lumen-p15-create-is.png" width="700" alt="Preview 15 Create in Icelandic with colour choices, contrast, density, motion, seed, Generate, Mutate and A times B controls"></a>
+</p>
 
 *Create, Icelandic: **Búa til** = Generate, **Stökkbreyta** = Mutate, and **A × B → A** breeds the other bank into the active side. Contrast, density, motion and seed are directly editable.*
 
@@ -58,7 +68,9 @@ Choose lights in the order you want them to move. Motion and Advanced share **on
 
 The selected string model below runs along eight chosen steps. Speed, decay, path direction and the model can be changed while looking at the same instrument panel.
 
-<a href="media/lumen-p15-motion-studio-is.png"><img src="media/lumen-p15-motion-studio-is.png" width="1000" alt="Preview 15 Advanced physics view with String selected, an ordered eight-step path, speed, decay, reverse path and remove simulation layer controls"></a>
+<p align="center">
+<a href="media/lumen-p15-motion-studio-is.png"><img src="media/lumen-p15-motion-studio-is.png" width="700" alt="Preview 15 Advanced physics view with String selected, an ordered eight-step path, speed, decay, reverse path and remove simulation layer controls"></a>
+</p>
 
 *Advanced / Motion Studio, Icelandic. **Strengur** is String. This is a desktop simulation layer, not evidence of the model running in the instrument's firmware.*
 
