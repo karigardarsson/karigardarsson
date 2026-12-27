@@ -77,7 +77,7 @@ These are the defaults for the documented personal firmware builds. The pattern 
 
 *Studio and model captures; animated previews use simulated events. The final photograph shows the Behringer 2600 panel.*
 
-Development uses ChatGPT for discussion and Codex for research, programming and testing. Digitakt II modifications include work built on [DigiKit by Em D and contributors](https://github.com/ElekLabs/digikit). Individual projects retain their credits and licences.
+Digitakt II modifications include work built on [DigiKit by Em D and contributors](https://github.com/ElekLabs/digikit). Individual projects retain their credits and licences.
 
 [Profile](README.md) · [Syntakt QoL](syntakt-qol.md)
 

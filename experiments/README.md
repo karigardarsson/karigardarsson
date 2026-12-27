@@ -29,7 +29,7 @@ Technical notes on instruments, firmware tools and synthesis research. Experimen
 - [SY FOLD display controls](sy-fold.md).
 - [+Drive transfer validation](bang.md).
 
-Development uses ChatGPT for discussion and Codex for research, programming and testing. Digitakt II modifications include work built on [DigiKit by Em D and contributors](https://github.com/ElekLabs/digikit). Individual projects retain their credits and licences.
+Digitakt II modifications include work built on [DigiKit by Em D and contributors](https://github.com/ElekLabs/digikit). Individual projects retain their credits and licences.
 
 [Profile](../README.md)
 
