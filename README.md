@@ -12,7 +12,7 @@ I also build the tools I need along the way.
 
 **[Listening Room — play the recordings](https://karigardarsson.github.io/karigardarsson/)**
 
-[LUMEN](#lumen) · [MOLI](#moli) · [Instruments](#instruments) · [Firmware](#firmware) · [Modwerk](#modwerk) · [Research](#research) · [Software & Hardware](#software) · [Experiments](#experiments)
+[LUMEN](#lumen) · [MOLI](#moli) · [Instruments](#instruments) · [Firmware](#firmware-development) · [Modwerk](#modwerk) · [Research](#research) · [Software & Hardware](#software) · [Experiments](#experiments)
 
 ## Connections between the projects
 
@@ -89,144 +89,78 @@ I was making a synthesizer for my nephew.
 </tr>
 </table>
 
-*Software-rendered MOLI screens.*
+*Three screens, one sound. BEEP BUDDY in LFO World, Robots and Explorer. Software renders.*
 
-Twelve worlds and 228 factory sounds sit behind four immediate controls: **Colour, Shape, Motion and Magic**.
+MOLI has twelve sound worlds, 228 factory sounds and four main controls.
 
-[Read MOLI — A synthesizer for my nephew](moli.md)
+**Colour · Shape · Motion · Magic**
+
+He could discover what an LFO does long before he ever needed to know what the hell an LFO was.
+
+[Explore MOLI](moli.md) · [Read the story — I made the wrong instrument first](moli.md#i-made-the-wrong-instrument-first)
 
 ## Instruments
 
 ### GRLAB
 *Dual-engine granular synthesizer · Digitakt II*
 
-I developed GRLAB to explore a different relationship between sampling and synthesis on the Digitakt II.
+I made a granular synth for the Digitakt II, then pulled it apart to get a smoother sound. I missed what the old one did to a piano loop.
+
+You can switch between the two while you play.
 
 <a href="experiments/grlab.md"><img src="experiments/media/grlab-flux-orbit.png" width="304" alt="GRLAB FLUX on the guitar sample at 35% position with ORBIT"></a> <a href="experiments/grlab.md"><img src="experiments/media/grlab-cloud-orbit.png" width="304" alt="GRLAB CLOUD on the same guitar, position and ORBIT settings"></a>
 
-*Same guitar, same spot, same settings. FLUX on the left, CLOUD on the right. Emulator captures.*
+*Same guitar, same position, same settings. FLUX on the left, CLOUD on the right. Emulator captures.*
 
-One of the most interesting things I discovered during development was how much musical potential there was in using unusually long grains at very low densities.
+Both engines use samples from the Digitakt's Project Pool. They have the same controls, but quite different ideas about what to do with the recording.
 
-With a piano recording, grain sizes approaching a second and barely any overlap, small movements of the position control produce entirely different musical phrases. The piano retains its character, but the timing and relationship between notes begin to change.
+Some of my favourite sounds come from grains approaching a second in length, with barely any overlap.
 
-I spent a considerable amount of time with a very short piano loop.
+**[▶ Listen to GRLAB — organ, piano and vocals](https://karigardarsson.github.io/karigardarsson/#grlab)**
 
-#### Two approaches to granular synthesis
-
-| FLUX | CLOUD |
-|---|---|
-| *Rhythmic · Discontinuous · Textural* | *Continuous · Diffuse · Atmospheric* |
-| Longer grains, distinct boundaries and irregular movement. Particularly interesting for melodic material, rhythmic reconstruction and lo-fi textures. | Smoother transitions, overlapping grains and sustained textures. Designed for evolving pads, drones and harmonic soundscapes. |
-
-I spent a lot of time trying to make FLUX behave itself. When I finally succeeded, I realised I'd removed some of the things I liked about it.
-
-So now there are two engines.
-
-#### Smart Position
-
-On some recordings, silence at the beginning and end of a sample made most of the position control unusable.
-
-Smart Position analyses the sample and maps the full travel of the control to its audible region, preserving internal silence, transients and natural decay without modifying the original recording.
-
-The analysis runs on the Digitakt II's ColdFire processor, allowing the SHARC DSP to continue handling synthesis.
-
-[Explore GRLAB](experiments/grlab.md)
-
-<details>
-<summary>Try the long-grain idea</summary>
-
-With jitter and size variation off, a **600 ms** grain at **DENSITY 1×** starts another grain every 600 ms. Below 1× there is a gap; above it grains overlap. The guitar and piano experiments used roughly **600–1000 ms** grains at **0.8–1.2×** density.
-
-**FIELD** adds continuous pitch motion through DRIFT, ORBIT and FOLD. It advances when a grain starts, so changing density changes its rate in time too.
-
-[Controls, FIELD examples, processor split and the pitch-table correction](experiments/grlab.md)
-
-</details>
+[Explore GRLAB · Development and design](experiments/grlab.md)
 
 ### Resonant Grafting
 *Sample-driven resonant synthesis · Digitakt II*
 
 What would it sound like to play a piece of metal with a human voice?
 
-Resonant Grafting is an instrument I developed to explore the relationship between the sound that excites a physical object and the resonant properties of the object itself.
+I built a synth that takes two samples. One tells it what to hit. The other tells it what to hit it with.
 
-<a href="experiments/resonant-grafting.md"><img src="experiments/media/rg-metal-grit.png" width="304" alt="RG with METAL GRIT loaded and POSITION visible"></a> <a href="experiments/resonant-grafting.md"><img src="experiments/media/rg-metal-grit-func.png" width="304" alt="The same METAL GRIT sample with FUNC controls and TIME at 0.50x"></a>
+**[▶ One organ sample. Four different instruments.](https://karigardarsson.github.io/karigardarsson/#rg-organ-original)**
 
-*Emulator captures of experimental builds. The same sample is shown on both pages; TIME changes excitation speed independently of resonator tuning.*
+<a href="experiments/resonant-grafting.md"><img src="experiments/media/rg-metal-grit.png" width="304" alt="EXCITE. The strike position on the METAL GRIT waveform."></a> <a href="experiments/resonant-grafting.md"><img src="experiments/media/rg-metal-150-body.png" width="304" alt="BODY. Twelve resonances extracted from METAL 150."></a>
 
-One sample provides the excitation. The other defines the resonant character of the instrument. A bank of twelve resonators creates an instrument with characteristics borrowed from both recordings.
+RG analyses one recording, extracts up to twelve resonant frequencies and estimates how long each one rings. The other recording supplies the energy that sets them in motion.
 
-A rimshot can excite the resonances of a piece of metal. A vocal recording can introduce constantly changing energy into the same resonant structure.
+Both samples come from the Digitakt's Project Pool.
 
-The excitation can change speed independently while the resonators remain in tune.
+[▶ Bell Growl](https://karigardarsson.github.io/karigardarsson/#rg-bell-growl) · [▶ RG and DUM on one of my tracks](https://karigardarsson.github.io/karigardarsson/#rg-dum)
 
-Resonant Grafting grew out of two earlier synthesis experiments I had set aside. Revisiting the work behind both led to an instrument considerably different from either of them.
-
-During development, three sounds caught my attention. A banjo-like pluck, a bell and a sustained pad. They came from different synthesis approaches, and I wanted to find out whether a single engine could produce all three using the same set of controls.
-
-During one of my early hardware tests, I sat down to check a few changes and ended up playing it for 45 minutes. That's usually a good sign.
-
-[Explore Resonant Grafting](experiments/resonant-grafting.md)
-
-<details>
-<summary>Analysis, performance controls and the resonant body</summary>
-
-BODY analysis picks up to twelve spectral peaks and estimates their individual decay times. The frequency relationships are retained when the bank is transposed.
-
-**FUNC LATCH** makes TIME and Living BODY DEPTH/SPEED accessible while leaving the trig keys available to play notes. **Living BODY** couples pitch movement to changes in level and decay.
-
-<a href="experiments/resonant-grafting.md"><img src="experiments/media/rg-metal-150-analysis.png" width="304" alt="METAL 150 BODY analysis with twelve resonance bars and READY status"></a>
-
-[Analysis details, automatic gain and controls](experiments/resonant-grafting.md)
-
-</details>
+[Explore Resonant Grafting · Development and design](experiments/resonant-grafting.md)
 
 ### SLÁTRARINN
-*The Butcher · Standalone multi-engine electronic instrument*
+*The Butcher · Standalone electronic instrument*
 
 **In active development**
 
 At some point I got tired of counting bytes.
 
-I had a growing collection of synthesis ideas that wouldn't fit inside the Digitakt II or Syntakt. So I decided to build my own instrument.
+I'd spent quite a bit of time developing instruments for the Digitakt II, Syntakt and Daisy Seed. I had a growing collection of synthesis ideas and a fairly good idea of what I'd do with them if I had considerably more room.
 
-SLÁTRARINN is an electronic instrument I'm developing around a Raspberry Pi, a touchscreen and external MIDI controllers.
+I also had a Raspberry Pi 5 sitting in a rather nice wooden box that my dad and I had built.
 
-The project brings together several of my earlier synthesis experiments, alongside new instruments designed specifically for this platform.
+[![SLÁTRARINN in its handmade enclosure, with touchscreen, four physical knobs and connections to the surrounding instruments](media/slatrarinn/cover.png)](media/slatrarinn/cover.png)
 
-[Explore SLÁTRARINN — eight engines, controls and photographs](slatrarinn.md)
+SLÁTRARINN currently has eight sound engines, a touchscreen, four physical encoders and a shared sample pool.
 
-<details>
-<summary>Sound engines, interaction design and hardware workflows</summary>
+Six of those engines have their origins in earlier projects of mine. I got to revisit a number of design decisions I'd made under some fairly entertaining hardware constraints.
 
-#### Sound engines
+I still sequence it with the Digitakt.
 
-| Engine | Synthesis |
-|---|---|
-| **SVIFRYK** | Granular synthesis |
-| **ÁGRÆÐSLA** | Sample-driven resonant synthesis |
-| **MÓTUN** | Frequency modulation |
+[The eight engines](slatrarinn.md) · [Development and design](slatrarinn-story.md)
 
-#### Interaction design
-
-I particularly enjoy designing instruments that encourage experimentation. I want to be able to get somewhere interesting without necessarily knowing where I'm going.
-
-Each engine has a set of immediately accessible controls. Parameters can be reassigned, allowing the same physical controls to serve different purposes across instruments and presets.
-
-The interface is designed around a combination of touchscreen interaction, external controllers and hardware sequencing.
-
-#### Working with other instruments
-
-My Digitakt II remains at the centre of my sequencing setup. SLÁTRARINN was designed to work alongside it, with external parameter control, MIDI recording and integration into existing hardware workflows.
-
-Development is ongoing, particularly around interaction between sound engines, modulation and audio processing.
-
-</details>
-
-*Private development project.*
-
-<a id="firmware"></a>
+---
 
 ## Firmware Development
 *Elektron Digitakt II & Syntakt*
@@ -688,38 +622,76 @@ I built an offline space for exploring rhythmic and melodic ideas while keeping 
 [Explore Musical Starting Surface](musical-starting-surface.md)
 
 ### STJÓRINN
-*Custom SMK-37 PRO MIDI controller*
+*Custom MIDI controller firmware · M-VAVE SMK-37 PRO*
 
-A keyboard controller built around selecting an instrument, recording a performance into Digitakt II and returning to the Elektron sequencing workflow. The **STJÓRINN → SLÁTRARINN → Digitakt II → SLÁTRARINN** USB route has hardware evidence for recording, playback, velocity, note length and Project reload.
+I own quite a few synthesizers. I'd prefer to spend as little time as possible operating most of them.
 
-```mermaid
-flowchart LR
-  K[STJÓRINN] --> B[SLÁTRARINN bridge]
-  B --> D[Digitakt II recording]
-  D --> S[SLÁTRARINN playback]
-```
+I do most of my sequencing on a Digitakt II and wanted a keyboard that would let me play, record and control the instruments around it without constantly rearranging my entire setup.
 
-[See the tested route, controls and foundations](stjorinn.md)
+So I developed my own controller firmware for the SMK-37 PRO.
 
+STJÓRINN has since become a dedicated performance controller for SLÁTRARINN as well, with bidirectional communication, parameter feedback, chord memory, motion recording, morphing and a handful of other things I apparently needed.
 
+The original recording workflow is running on hardware. The latest version is in development.
+
+[STJÓRINN — The controller, the firmware and the MIDI situation](stjorinn.md)
 
 ### Lunar Apparatus
-*Daisy Seed · Touchscreen · Embedded DSP*
+*Daisy Seed · Embedded DSP · Touchscreen*
 
-A hardware instrument built around live sampling, sound manipulation and resynthesis.
+I wanted to be able to record something after I'd played it.
 
-The project explores how a touchscreen and physical controls can work together in an instrument designed for experimentation and live performance.
+Lunar continuously remembers the last ten seconds of stereo audio. Press a button, find something interesting on the waveform and play it polyphonically over MIDI.
 
-[View project](https://github.com/karigardarsson/lunar-apparatus)
+I've since used the same hardware to develop a collection of experimental instruments, including a hybrid synthesizer, several approaches to voice resynthesis, a speech synthesizer and a particularly enjoyable little stuttering machine.
+
+A considerable number of perfectly functional ideas have been abandoned along the way.
+
+[Inside Lunar Apparatus](experiments/lunar-apparatus.md) · [Project](https://github.com/karigardarsson/lunar-apparatus)
+
+### Mutant Resonator
+*Teensy 4.1 · Physical modelling · Multi-engine synthesis*
+
+I started with six voices and four potentiometers.
+
+EXCITER. BODY. DECAY. DAMP.
+
+What am I hitting, what am I hitting it with, and how long does it take to shut up?
+
+Mutant grew into a two-part MIDI synthesizer with eight sound engines, a shared modulation system and a factory library of over a thousand patches.
+
+A surprising amount of what I've built since can be traced back to those four knobs.
+
+[Mutant Resonator — Development and design](experiments/mutant-resonator.md)
+
+### F103 Mutant
+*Standalone wavetable synthesizer · STM32F103C8T6*
+
+64 KB of flash. 20 KB of RAM.
+
+I wanted to see how much synthesizer I could get out of it.
+
+Two oscillators, 32 wavetables, a sub oscillator, hard sync, phase modulation, a resonant multimode filter, two LFOs, a modulation matrix, effects, MIDI, patch morphing and a 32-step generative sequencer.
+
+The display is 1.44 inches.
+
+I put a help system on it.
+
+[Inside F103 Mutant](experiments/f103-mutant.md)
 
 ### MIDI Swiss Army Knife
-*Teensy · MIDI sequencing and performance*
 
-A dedicated hardware controller developed around my Digitakt II workflow.
+*Teensy 4.1 · MIDI · Embedded systems · Elektron*
 
-The project combines MIDI communication, pattern generation, rhythm exploration and performance controls. In MIX LAB, I can start with a single kick drum, explore rhythmic variations and send the result directly to a track.
+I wanted something to help me write music with the equipment I already owned.
 
-[View project](https://github.com/karigardarsson/midi-swiss-army-knife)
+I built a hardware controller for exploring chord progressions, melodies, basslines, arpeggios and drum patterns. It can suggest what might work with what I've already written, let me try something completely different and write my choices directly into a Digitakt II pattern.
+
+I was particularly interested in finding out why certain things worked together.
+
+Occasionally, why they didn't.
+
+[How I built it](experiments/midi-swiss-army-knife.md) · [Hardware and technical notes](https://github.com/karigardarsson/midi-swiss-army-knife)
 
 ### Synthesis DNA
 *Audio analysis · Resynthesis · Browser*
